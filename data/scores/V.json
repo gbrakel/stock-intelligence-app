@@ -2,6 +2,21 @@
   "ticker": "V",
   "history": [
     {
+      "date": "2026-12-01",
+      "composite": 59.5,
+      "signal": "exit_watch",
+      "signal_confidence": 0.68,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 79.7,
+        "growth_trend": 56.7,
+        "valuation": 47.7,
+        "sentiment": 64.8,
+        "technical": 80.7,
+        "risk_penalty": 29.4
+      }
+    },
+    {
       "date": "2026-11-28",
       "composite": 60.4,
       "signal": "exit_watch",

@@ -2,6 +2,21 @@
   "ticker": "TMO",
   "history": [
     {
+      "date": "2026-12-01",
+      "composite": 47.3,
+      "signal": "exit_watch",
+      "signal_confidence": 0.58,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 47.3,
+        "growth_trend": 47.0,
+        "valuation": 51.2,
+        "sentiment": 77.9,
+        "technical": 70.1,
+        "risk_penalty": 42.2
+      }
+    },
+    {
       "date": "2026-11-28",
       "composite": 47.0,
       "signal": "exit_watch",
