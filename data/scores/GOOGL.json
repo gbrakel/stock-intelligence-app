@@ -2,6 +2,21 @@
   "ticker": "GOOGL",
   "history": [
     {
+      "date": "2026-12-02",
+      "composite": 46.5,
+      "signal": "exit",
+      "signal_confidence": 0.55,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 60.7,
+        "growth_trend": 50.7,
+        "valuation": 68.2,
+        "sentiment": 64.3,
+        "technical": 32.7,
+        "risk_penalty": 48.6
+      }
+    },
+    {
       "date": "2026-12-01",
       "composite": 46.3,
       "signal": "exit",
