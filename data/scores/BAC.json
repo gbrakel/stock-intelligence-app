@@ -2,6 +2,21 @@
   "ticker": "BAC",
   "history": [
     {
+      "date": "2026-12-03",
+      "composite": 46.7,
+      "signal": "reduce",
+      "signal_confidence": 0.56,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 55.2,
+        "growth_trend": 50.3,
+        "valuation": 89.9,
+        "sentiment": 64.5,
+        "technical": 24.6,
+        "risk_penalty": 45.4
+      }
+    },
+    {
       "date": "2026-12-02",
       "composite": 48.7,
       "signal": "reduce",

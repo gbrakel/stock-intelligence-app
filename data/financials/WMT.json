@@ -2,26 +2,10 @@
   "ticker": "WMT",
   "quarterly": [
     {
-      "period_end": "2026-10-31",
-      "revenue": null,
-      "net_income": null,
-      "eps": 0.62,
-      "gross_margin": null,
-      "operating_margin": null,
-      "net_margin": null,
-      "free_cash_flow": null,
-      "total_debt": null,
-      "total_equity": null,
-      "cash_and_equivalents": null,
-      "roe": null,
-      "roa": null,
-      "shares_outstanding": 7931000000.0
-    },
-    {
       "period_end": "2026-07-31",
       "revenue": 187937000000.0,
       "net_income": 6366000000.0,
-      "eps": 0.8,
+      "eps": null,
       "gross_margin": 0.261433352666053,
       "operating_margin": 0.04992630509159984,
       "net_margin": 0.033873053203999214,
@@ -31,13 +15,13 @@
       "cash_and_equivalents": 11529000000.0,
       "roe": 0.060744854435633926,
       "roa": 0.021659396966459576,
-      "shares_outstanding": 7954000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2026-04-30",
       "revenue": 177751000000.0,
       "net_income": 5330000000.0,
-      "eps": 0.67,
+      "eps": null,
       "gross_margin": 0.25143599754713053,
       "operating_margin": 0.04215447451772423,
       "net_margin": 0.029985766606095043,
@@ -47,13 +31,13 @@
       "cash_and_equivalents": 10729000000.0,
       "roe": 0.052785342906660065,
       "roa": 0.018404251278456667,
-      "shares_outstanding": 7969000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2026-01-31",
       "revenue": 190656000000.0,
       "net_income": 4237000000.0,
-      "eps": 0.53,
+      "eps": null,
       "gross_margin": 0.24673233467606578,
       "operating_margin": 0.04567388385364216,
       "net_margin": 0.022223271231957033,
@@ -63,13 +47,13 @@
       "cash_and_equivalents": 10727000000.0,
       "roe": 0.03990393671124506,
       "roa": 0.014884005227141794,
-      "shares_outstanding": 7971000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2025-10-31",
       "revenue": 179496000000.0,
       "net_income": 6143000000.0,
-      "eps": 0.77,
+      "eps": null,
       "gross_margin": 0.24953202299772698,
       "operating_margin": 0.03730445246690734,
       "net_margin": 0.034223603868609884,
@@ -79,7 +63,7 @@
       "cash_and_equivalents": 10582000000.0,
       "roe": 0.05992469174340565,
       "roa": 0.02128146056711299,
-      "shares_outstanding": 7974000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2025-07-31",
@@ -103,7 +87,7 @@
       "period_end": "2026-01-31",
       "revenue": 713163000000.0,
       "net_income": 21893000000.0,
-      "eps": 2.74,
+      "eps": null,
       "gross_margin": 0.24926699786724774,
       "operating_margin": 0.041820733829433104,
       "net_margin": 0.03069845182658102,
@@ -113,13 +97,13 @@
       "cash_and_equivalents": 10727000000.0,
       "roe": 0.2061876059521567,
       "roa": 0.07690713392443127,
-      "shares_outstanding": 7983000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2025-01-31",
       "revenue": 680985000000.0,
       "net_income": 19436000000.0,
-      "eps": 2.42,
+      "eps": null,
       "gross_margin": 0.24851061330278934,
       "operating_margin": 0.04309639713062696,
       "net_margin": 0.028541010448100913,
@@ -129,13 +113,13 @@
       "cash_and_equivalents": 9037000000.0,
       "roe": 0.19895180772222903,
       "roa": 0.07451796812397679,
-      "shares_outstanding": 8041000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2024-01-31",
       "revenue": 648125000000.0,
       "net_income": 15511000000.0,
-      "eps": 1.92,
+      "eps": null,
       "gross_margin": 0.24375390549662487,
       "operating_margin": 0.0416771456123433,
       "net_margin": 0.023932111861137896,
@@ -145,13 +129,13 @@
       "cash_and_equivalents": 9867000000.0,
       "roe": 0.1712579081604487,
       "roa": 0.0614542846841707,
-      "shares_outstanding": 8076000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2023-01-31",
       "revenue": 611289000000.0,
       "net_income": 11680000000.0,
-      "eps": 1.43,
+      "eps": null,
       "gross_margin": 0.24140463839525986,
       "operating_margin": 0.03341790871420883,
       "net_margin": 0.01910716535059522,
@@ -161,7 +145,7 @@
       "cash_and_equivalents": 8625000000.0,
       "roe": 0.13906251860318367,
       "roa": 0.04802690822666398,
-      "shares_outstanding": 8172000000.0
+      "shares_outstanding": null
     },
     {
       "period_end": "2022-01-31",
@@ -181,12 +165,12 @@
     }
   ],
   "valuation": {
-    "pe_ratio": 46.326088,
-    "forward_pe": 39.605984,
-    "ev_ebitda": 23.639,
-    "price_to_sales": 1.3586743,
-    "peg_ratio": 2.21,
-    "market_cap": 1012455571456,
-    "enterprise_value": 1084057124864
+    "pe_ratio": 47.742424,
+    "forward_pe": 39.06182,
+    "ev_ebitda": 23.517,
+    "price_to_sales": 1.3393346,
+    "peg_ratio": 2.16,
+    "market_cap": 998044008448,
+    "enterprise_value": 1078435053568
   }
 }

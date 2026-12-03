@@ -2,6 +2,21 @@
   "ticker": "JNJ",
   "history": [
     {
+      "date": "2026-12-03",
+      "composite": 50.4,
+      "signal": "reduce",
+      "signal_confidence": 0.68,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 58.1,
+        "growth_trend": 50.3,
+        "valuation": 61.2,
+        "sentiment": 70.4,
+        "technical": 57.9,
+        "risk_penalty": 37.0
+      }
+    },
+    {
       "date": "2026-12-02",
       "composite": 50.8,
       "signal": "exit_watch",

@@ -2,6 +2,21 @@
   "ticker": "BLK",
   "history": [
     {
+      "date": "2026-12-03",
+      "composite": 52.9,
+      "signal": "reduce",
+      "signal_confidence": 0.76,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 62.7,
+        "growth_trend": 62.9,
+        "valuation": 57.9,
+        "sentiment": 64.0,
+        "technical": 65.3,
+        "risk_penalty": 45.1
+      }
+    },
+    {
       "date": "2026-12-02",
       "composite": 52.0,
       "signal": "exit_watch",
