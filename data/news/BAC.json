@@ -2,6 +2,17 @@
   "ticker": "BAC",
   "articles": [
     {
+      "headline": "Merrill Has Gone on a Hiring Tear in Recent Weeks, Recruiting Financial Advisors With $3.4 Billion",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f503f2c4566dc081102fd8cf6e4d20c4493b0bdddcea08017e2e3592ed08ccdd",
+      "published_at": "2026-12-03T21:57:00",
+      "sentiment": "negative",
+      "sentiment_score": -0.627,
+      "sentiment_confidence": 0.627,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "NVDA, MU: Why BofA Sees No Slowdown in Chip Demand",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=c8cd55fba00afff611a572b1a4ce2fa27bf73ff7e37cd055236ce3938dd8f8f0",
@@ -31,6 +42,17 @@
       "sentiment": "positive",
       "sentiment_score": 0.953,
       "sentiment_confidence": 0.953,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "S&P 500 Most-Active Stocks in Latest Session: Cisco Gains 8.58%, Salesforce Falls 6.48%",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=437d7e8bacf8913050879cc01c92795997545259407c19354e6813996a7e9c01",
+      "published_at": "2026-12-03T19:06:06",
+      "sentiment": "negative",
+      "sentiment_score": -0.962,
+      "sentiment_confidence": 0.962,
       "relevance_score": 1.0,
       "event_type": null
     },
@@ -526,28 +548,6 @@
       "sentiment": "positive",
       "sentiment_score": 0.95,
       "sentiment_confidence": 0.95,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "NuScale Power Rises 4% Despite Bank of America Slashing Its Target From $12 to $4; Oklo Climbs 5%, Energy Fuels Rallies 4% on Rare Earth Milestones",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=493fcfa09982f325b0fa9c8eeb29c82c260435fe11fb97ea69c12d79eff025d6",
-      "published_at": "2026-12-01T15:53:39",
-      "sentiment": "positive",
-      "sentiment_score": 0.891,
-      "sentiment_confidence": 0.891,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "The Case to Buy the Dip Ahead of 2027",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ea78cb485824dc481f602d36f0733180dc43068246e73721be46e05e914ed5f8",
-      "published_at": "2026-12-01T15:30:31",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.8,
       "relevance_score": 1.0,
       "event_type": null
     }

@@ -2,6 +2,21 @@
   "ticker": "AMT",
   "history": [
     {
+      "date": "2026-12-04",
+      "composite": 64.5,
+      "signal": "reduce",
+      "signal_confidence": 0.52,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 54.2,
+        "valuation": 100.0,
+        "sentiment": 59.6,
+        "technical": 59.8,
+        "risk_penalty": 46.5
+      }
+    },
+    {
       "date": "2026-12-03",
       "composite": 65.3,
       "signal": "reduce",

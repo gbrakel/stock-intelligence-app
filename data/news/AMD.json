@@ -2,6 +2,50 @@
   "ticker": "AMD",
   "articles": [
     {
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as OpenAI report revives AI fears, with jobs report on deck",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=d5ad67d6df5472f412538500ab1d179c6fb79b69d7998fd44b9974b44d70d050",
+      "published_at": "2026-12-04T09:04:32",
+      "sentiment": "negative",
+      "sentiment_score": -0.952,
+      "sentiment_confidence": 0.952,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=97dcba2049f25eb1452869d0c785e6d843403619178e1f3b543d8d226b93ba7f",
+      "published_at": "2026-12-04T06:10:13",
+      "sentiment": "negative",
+      "sentiment_score": -0.947,
+      "sentiment_confidence": 0.947,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Nvidia admits its chips reach China: What that costs shareholders",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=211bf5a920d99ea3d1011fa92e9c49f6030245a8f45a8845538be041d53d9750",
+      "published_at": "2026-12-03T22:13:02",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.902,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Jensen Huang\u2019s Senate Hearing Shows Nvidia\u2019s Woes Are Far From Over",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=aad3abcd2860cd693cc3adbaccf246f6e4047317a54228855462de46f5e56ec2",
+      "published_at": "2026-12-03T21:49:00",
+      "sentiment": "positive",
+      "sentiment_score": 0.59,
+      "sentiment_confidence": 0.59,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "Broadcom\u2019s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=5695aa61cc2ca464314e71976058db2ac9c9e4df174bf37c5f708524e446106a",
@@ -504,50 +548,6 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.931,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Jeff Bezos Sees a Fourth Pillar for Amazon. Should Nvidia Investors Be Worried?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=421baf3858523aced2995afe6c92306c7a763d343de891d00c41d7cc1e35d241",
-      "published_at": "2026-12-02T17:57:25",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.881,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "What Just Happened To AMD Stock?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2aac74a8778abd7e133fadb563e94b2d3975cd118ffb9aad75354275ab100f5b",
-      "published_at": "2026-12-02T17:51:38",
-      "sentiment": "negative",
-      "sentiment_score": -0.559,
-      "sentiment_confidence": 0.559,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Advanced Micro Devices (AMD) Expands AI Push With Helios Rack And New EPYC Servers",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=629477f56fd2b15e112c3413ae0a766c489b5a94a69ffae62760ba824bf9bf6c",
-      "published_at": "2026-12-02T17:13:39",
-      "sentiment": "positive",
-      "sentiment_score": 0.659,
-      "sentiment_confidence": 0.659,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Astera Labs Chairman's Stock Sale Plan Rattles Investors",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=37cdad6c8668efd8ddf1a46349304d6501c3b595353ee8ff91919b7411f886a3",
-      "published_at": "2026-12-02T17:11:36",
-      "sentiment": "negative",
-      "sentiment_score": -0.877,
-      "sentiment_confidence": 0.877,
       "relevance_score": 1.0,
       "event_type": null
     }

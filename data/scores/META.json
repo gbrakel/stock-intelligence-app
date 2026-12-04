@@ -2,6 +2,21 @@
   "ticker": "META",
   "history": [
     {
+      "date": "2026-12-04",
+      "composite": 38.8,
+      "signal": "exit_watch",
+      "signal_confidence": 0.71,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 41.6,
+        "growth_trend": 41.0,
+        "valuation": 68.6,
+        "sentiment": 60.4,
+        "technical": 51.3,
+        "risk_penalty": 53.3
+      }
+    },
+    {
       "date": "2026-12-03",
       "composite": 38.8,
       "signal": "exit_watch",
