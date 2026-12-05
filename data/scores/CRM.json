@@ -2,6 +2,21 @@
   "ticker": "CRM",
   "history": [
     {
+      "date": "2026-12-05",
+      "composite": 43.2,
+      "signal": "exit_watch",
+      "signal_confidence": 0.56,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 53.1,
+        "growth_trend": 57.2,
+        "valuation": 85.2,
+        "sentiment": 46.1,
+        "technical": 36.6,
+        "risk_penalty": 56.0
+      }
+    },
+    {
       "date": "2026-12-04",
       "composite": 43.4,
       "signal": "exit",

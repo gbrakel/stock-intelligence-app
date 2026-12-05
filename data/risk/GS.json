@@ -1,19 +1,20 @@
 {
   "ticker": "GS",
   "risk_level": "high",
-  "overall_risk_score": 61.3,
+  "overall_risk_score": 61.4,
   "factors": {
-    "volatility": 69.2,
+    "volatility": 70.0,
     "debt_burden": 90.0,
     "earnings_consistency": 50.0,
     "cash_burn": 48.0,
     "sector_risk": 50.0,
-    "sentiment_stability": 47.2,
+    "sentiment_stability": 47.9,
     "liquidity": 71.4,
     "drawdown": 62.1,
     "concentration": 40.0
   },
   "risk_flags": [
+    "High volatility (annualized)",
     "Elevated debt-to-equity ratio",
     "Low relative trading volume"
   ]

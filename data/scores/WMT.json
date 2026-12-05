@@ -2,6 +2,21 @@
   "ticker": "WMT",
   "history": [
     {
+      "date": "2026-12-05",
+      "composite": 53.6,
+      "signal": "hold",
+      "signal_confidence": 0.79,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 51.7,
+        "growth_trend": 61.9,
+        "valuation": 70.0,
+        "sentiment": 68.6,
+        "technical": 76.7,
+        "risk_penalty": 38.4
+      }
+    },
+    {
       "date": "2026-12-04",
       "composite": 53.3,
       "signal": "hold",
