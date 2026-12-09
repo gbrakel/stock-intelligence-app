@@ -2,6 +2,21 @@
   "ticker": "INTC",
   "history": [
     {
+      "date": "2026-12-09",
+      "composite": 33.2,
+      "signal": "reduce",
+      "signal_confidence": 0.61,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 47.6,
+        "growth_trend": 40.0,
+        "valuation": 50.6,
+        "sentiment": 52.2,
+        "technical": 15.4,
+        "risk_penalty": 54.2
+      }
+    },
+    {
       "date": "2026-12-08",
       "composite": 32.2,
       "signal": "reduce",

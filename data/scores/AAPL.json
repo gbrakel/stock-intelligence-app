@@ -2,6 +2,21 @@
   "ticker": "AAPL",
   "history": [
     {
+      "date": "2026-12-09",
+      "composite": 46.5,
+      "signal": "reduce",
+      "signal_confidence": 0.55,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 67.8,
+        "growth_trend": 40.0,
+        "valuation": 29.8,
+        "sentiment": 59.8,
+        "technical": 71.1,
+        "risk_penalty": 39.1
+      }
+    },
+    {
       "date": "2026-12-08",
       "composite": 46.1,
       "signal": "reduce",
