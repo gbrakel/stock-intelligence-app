@@ -1,26 +1,50 @@
 [
   {
     "ticker": "UNH",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "LLY",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "ABBV",
     "previous_signal": "reduce",
     "new_signal": "hold",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   {
-    "ticker": "JNJ",
+    "ticker": "V",
     "previous_signal": "hold",
     "new_signal": "reduce",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   {
-    "ticker": "MCD",
+    "ticker": "XOM",
     "previous_signal": "hold",
     "new_signal": "reduce",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
   },
   {
-    "ticker": "NEE",
-    "previous_signal": "buy",
+    "ticker": "CVX",
+    "previous_signal": "hold",
     "new_signal": "reduce",
-    "date": "2026-12-09"
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "DIS",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-10"
+  },
+  {
+    "ticker": "CMCSA",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-10"
   }
 ]

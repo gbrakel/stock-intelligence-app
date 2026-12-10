@@ -2,6 +2,21 @@
   "ticker": "AMT",
   "history": [
     {
+      "date": "2026-12-10",
+      "composite": 68.6,
+      "signal": "buy",
+      "signal_confidence": 0.62,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 60.0,
+        "valuation": 100.0,
+        "sentiment": 67.2,
+        "technical": 70.3,
+        "risk_penalty": 46.1
+      }
+    },
+    {
       "date": "2026-12-09",
       "composite": 67.6,
       "signal": "buy",

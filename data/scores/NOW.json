@@ -2,6 +2,21 @@
   "ticker": "NOW",
   "history": [
     {
+      "date": "2026-12-10",
+      "composite": 32.3,
+      "signal": "exit",
+      "signal_confidence": 0.58,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 41.3,
+        "growth_trend": 40.0,
+        "valuation": 50.9,
+        "sentiment": 56.4,
+        "technical": 21.4,
+        "risk_penalty": 57.5
+      }
+    },
+    {
       "date": "2026-12-09",
       "composite": 32.5,
       "signal": "exit",

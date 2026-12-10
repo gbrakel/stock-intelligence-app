@@ -2,6 +2,21 @@
   "ticker": "MCD",
   "history": [
     {
+      "date": "2026-12-10",
+      "composite": 63.3,
+      "signal": "reduce",
+      "signal_confidence": 0.56,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 75.0,
+        "growth_trend": 80.0,
+        "valuation": 78.7,
+        "sentiment": 66.1,
+        "technical": 67.6,
+        "risk_penalty": 47.0
+      }
+    },
+    {
       "date": "2026-12-09",
       "composite": 63.6,
       "signal": "reduce",
