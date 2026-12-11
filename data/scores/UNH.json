@@ -2,6 +2,21 @@
   "ticker": "UNH",
   "history": [
     {
+      "date": "2026-12-11",
+      "composite": 52.5,
+      "signal": "hold",
+      "signal_confidence": 0.75,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 67.4,
+        "growth_trend": 60.0,
+        "valuation": 85.0,
+        "sentiment": 61.1,
+        "technical": 37.4,
+        "risk_penalty": 47.9
+      }
+    },
+    {
       "date": "2026-12-10",
       "composite": 53.6,
       "signal": "reduce",

@@ -2,6 +2,21 @@
   "ticker": "MRK",
   "history": [
     {
+      "date": "2026-12-11",
+      "composite": 62.4,
+      "signal": "hold",
+      "signal_confidence": 0.59,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 75.3,
+        "growth_trend": 80.0,
+        "valuation": 60.0,
+        "sentiment": 68.9,
+        "technical": 60.6,
+        "risk_penalty": 40.0
+      }
+    },
+    {
       "date": "2026-12-10",
       "composite": 61.4,
       "signal": "hold",

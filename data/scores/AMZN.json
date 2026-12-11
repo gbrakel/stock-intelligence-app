@@ -2,6 +2,21 @@
   "ticker": "AMZN",
   "history": [
     {
+      "date": "2026-12-11",
+      "composite": 37.5,
+      "signal": "reduce",
+      "signal_confidence": 0.75,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 34.1,
+        "growth_trend": 40.0,
+        "valuation": 64.5,
+        "sentiment": 62.6,
+        "technical": 52.5,
+        "risk_penalty": 46.1
+      }
+    },
+    {
       "date": "2026-12-10",
       "composite": 38.5,
       "signal": "reduce",

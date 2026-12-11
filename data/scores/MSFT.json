@@ -2,6 +2,21 @@
   "ticker": "MSFT",
   "history": [
     {
+      "date": "2026-12-11",
+      "composite": 51.0,
+      "signal": "reduce",
+      "signal_confidence": 0.7,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 71.2,
+        "growth_trend": 60.0,
+        "valuation": 52.1,
+        "sentiment": 58.6,
+        "technical": 44.4,
+        "risk_penalty": 44.8
+      }
+    },
+    {
       "date": "2026-12-10",
       "composite": 51.8,
       "signal": "reduce",

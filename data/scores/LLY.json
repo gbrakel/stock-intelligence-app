@@ -2,6 +2,21 @@
   "ticker": "LLY",
   "history": [
     {
+      "date": "2026-12-11",
+      "composite": 50.7,
+      "signal": "exit_watch",
+      "signal_confidence": 0.69,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 56.6,
+        "growth_trend": 60.0,
+        "valuation": 46.2,
+        "sentiment": 68.4,
+        "technical": 76.7,
+        "risk_penalty": 48.1
+      }
+    },
+    {
       "date": "2026-12-10",
       "composite": 51.6,
       "signal": "exit_watch",
