@@ -2,6 +2,21 @@
   "ticker": "AMD",
   "history": [
     {
+      "date": "2026-12-12",
+      "composite": 36.5,
+      "signal": "exit_watch",
+      "signal_confidence": 0.72,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 61.1,
+        "growth_trend": 40.0,
+        "valuation": 22.4,
+        "sentiment": 52.5,
+        "technical": 29.1,
+        "risk_penalty": 50.0
+      }
+    },
+    {
       "date": "2026-12-11",
       "composite": 36.1,
       "signal": "exit_watch",

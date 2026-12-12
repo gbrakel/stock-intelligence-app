@@ -4,18 +4,18 @@
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "10 negative articles in last 48 hours"
+      "13 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "MSFT",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "13 negative articles in last 48 hours"
+      "19 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "NVDA",
@@ -23,49 +23,49 @@
     "severity": 0.45,
     "triggers": [
       "Debt-to-equity increased 139% over recent quarters",
-      "25 negative articles in last 48 hours",
+      "13 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 22% over 3 months"
+      "Underperforming sector by 23% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "GOOGL",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "14 negative articles in last 48 hours",
+      "18 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "META",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "18 negative articles in last 48 hours"
+      "12 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "AMZN",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "10 negative articles in last 48 hours"
+      "11 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "TSLA",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "15 negative articles in last 48 hours",
+      "17 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "AMD",
@@ -73,60 +73,61 @@
     "severity": 0.5,
     "triggers": [
       "Debt-to-equity increased 117% over recent quarters",
-      "22 negative articles in last 48 hours"
+      "20 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "CRM",
-    "signal": "reduce",
-    "severity": 0.47,
+    "signal": "exit",
+    "severity": 0.45,
     "triggers": [
       "Debt-to-equity increased 275% over recent quarters",
-      "11 negative articles in last 48 hours",
-      "Underperforming sector by 16% over 3 months"
+      "7 negative articles in last 48 hours",
+      "Price below declining 200-day SMA",
+      "Underperforming sector by 19% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "ORCL",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "16 negative articles in last 48 hours",
+      "20 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "ADBE",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "23 negative articles in last 48 hours",
+      "16 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "INTC",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "21 negative articles in last 48 hours",
+      "27 negative articles in last 48 hours",
       "Underperforming sector by 27% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "AVGO",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "16 negative articles in last 48 hours",
+      "13 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "CSCO",
@@ -135,7 +136,7 @@
     "triggers": [
       "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "NOW",
@@ -143,20 +144,20 @@
     "severity": 0.45,
     "triggers": [
       "Debt-to-equity increased 210% over recent quarters",
-      "5 negative articles in last 48 hours",
+      "4 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 25% over 3 months"
+      "Underperforming sector by 30% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "JNJ",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "3 negative articles in last 48 hours"
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "LLY",
@@ -164,77 +165,75 @@
     "severity": 0.6,
     "triggers": [
       "Guidance cut detected: 'Oxford Industries Inc (OXM) (Q3 2026) Earnings Call Highlights: Sales Miss, Guid'",
+      "7 negative articles in last 48 hours"
+    ],
+    "detected_at": "2026-12-12"
+  },
+  {
+    "ticker": "ABBV",
+    "signal": "reduce",
+    "severity": 0.5,
+    "triggers": [
       "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "JPM",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "16 negative articles in last 48 hours"
+      "11 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
-  },
-  {
-    "ticker": "V",
-    "signal": "reduce",
-    "severity": 0.5,
-    "triggers": [
-      "4 negative articles in last 48 hours"
-    ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "MA",
-    "signal": "exit_watch",
+    "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "Debt-to-equity increased 26% over recent quarters",
-      "3 negative articles in last 48 hours"
+      "Debt-to-equity increased 26% over recent quarters"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "BAC",
     "signal": "reduce",
     "severity": 0.43,
     "triggers": [
-      "16 negative articles in last 48 hours",
+      "13 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
       "Underperforming sector by 20% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "GS",
     "signal": "reduce",
-    "severity": 0.43,
+    "severity": 0.45,
     "triggers": [
-      "9 negative articles in last 48 hours",
-      "Price below declining 200-day SMA",
-      "Underperforming sector by 16% over 3 months"
+      "13 negative articles in last 48 hours",
+      "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "BLK",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "8 negative articles in last 48 hours"
+      "5 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "WMT",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "3 negative articles in last 48 hours"
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "KO",
@@ -243,27 +242,35 @@
     "triggers": [
       "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "PEP",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "9 negative articles in last 48 hours",
+      "3 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "COST",
-    "signal": "exit_watch",
-    "severity": 0.6,
+    "signal": "reduce",
+    "severity": 0.5,
     "triggers": [
-      "Guidance cut detected: 'The Lovesac Co (LOVE) (Q3 2027) Earnings Call Highlights: Sales Slump and Guidan'",
-      "15 negative articles in last 48 hours"
+      "11 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
+  },
+  {
+    "ticker": "MCD",
+    "signal": "reduce",
+    "severity": 0.5,
+    "triggers": [
+      "5 negative articles in last 48 hours"
+    ],
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "NKE",
@@ -273,76 +280,77 @@
       "9 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "XOM",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "4 negative articles in last 48 hours"
+      "8 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "CVX",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "9 negative articles in last 48 hours"
+      "17 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "CAT",
-    "signal": "reduce",
-    "severity": 0.43,
+    "signal": "exit",
+    "severity": 0.47,
     "triggers": [
-      "18 negative articles in last 48 hours",
+      "7-day average sentiment severely negative (-0.50)",
+      "26 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 25% over 3 months"
+      "Underperforming sector by 26% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "BA",
     "signal": "reduce",
     "severity": 0.43,
     "triggers": [
-      "8 negative articles in last 48 hours",
+      "6 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 17% over 3 months"
+      "Underperforming sector by 18% over 3 months"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "GE",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "6 negative articles in last 48 hours"
+      "8 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
+  },
+  {
+    "ticker": "DIS",
+    "signal": "reduce",
+    "severity": 0.5,
+    "triggers": [
+      "5 negative articles in last 48 hours"
+    ],
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "NFLX",
     "signal": "reduce",
     "severity": 0.43,
     "triggers": [
-      "4 negative articles in last 48 hours",
+      "12 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 27% over 3 months"
+      "Underperforming sector by 25% over 3 months"
     ],
-    "detected_at": "2026-12-11"
-  },
-  {
-    "ticker": "CMCSA",
-    "signal": "reduce",
-    "severity": 0.5,
-    "triggers": [
-      "3 negative articles in last 48 hours"
-    ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   },
   {
     "ticker": "NEE",
@@ -351,6 +359,6 @@
     "triggers": [
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-11"
+    "detected_at": "2026-12-12"
   }
 ]

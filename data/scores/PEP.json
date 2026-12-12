@@ -2,6 +2,21 @@
   "ticker": "PEP",
   "history": [
     {
+      "date": "2026-12-12",
+      "composite": 53.0,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 69.2,
+        "growth_trend": 60.0,
+        "valuation": 88.3,
+        "sentiment": 56.2,
+        "technical": 43.8,
+        "risk_penalty": 48.3
+      }
+    },
+    {
       "date": "2026-12-11",
       "composite": 52.8,
       "signal": "reduce",

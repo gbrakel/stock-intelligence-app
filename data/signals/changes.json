@@ -1,44 +1,56 @@
 [
   {
     "ticker": "CRM",
-    "previous_signal": "exit_watch",
-    "new_signal": "reduce",
-    "date": "2026-12-11"
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-12"
   },
   {
-    "ticker": "UNH",
+    "ticker": "ABBV",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "V",
     "previous_signal": "reduce",
     "new_signal": "hold",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "ticker": "MA",
-    "previous_signal": "reduce",
-    "new_signal": "exit_watch",
-    "date": "2026-12-11"
-  },
-  {
-    "ticker": "KO",
-    "previous_signal": "hold",
+    "previous_signal": "exit_watch",
     "new_signal": "reduce",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   },
   {
     "ticker": "COST",
-    "previous_signal": "reduce",
-    "new_signal": "exit_watch",
-    "date": "2026-12-11"
+    "previous_signal": "exit_watch",
+    "new_signal": "reduce",
+    "date": "2026-12-12"
   },
   {
     "ticker": "MCD",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "CAT",
     "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-11"
+    "new_signal": "exit",
+    "date": "2026-12-12"
   },
   {
     "ticker": "DIS",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-12"
+  },
+  {
+    "ticker": "CMCSA",
     "previous_signal": "reduce",
     "new_signal": "hold",
-    "date": "2026-12-11"
+    "date": "2026-12-12"
   }
 ]
