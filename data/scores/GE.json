@@ -2,6 +2,21 @@
   "ticker": "GE",
   "history": [
     {
+      "date": "2026-12-15",
+      "composite": 47.7,
+      "signal": "reduce",
+      "signal_confidence": 0.59,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 77.9,
+        "growth_trend": 40.0,
+        "valuation": 49.3,
+        "sentiment": 47.1,
+        "technical": 66.8,
+        "risk_penalty": 45.0
+      }
+    },
+    {
       "date": "2026-12-12",
       "composite": 49.9,
       "signal": "reduce",

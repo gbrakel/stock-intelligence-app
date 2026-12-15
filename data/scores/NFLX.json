@@ -2,6 +2,21 @@
   "ticker": "NFLX",
   "history": [
     {
+      "date": "2026-12-15",
+      "composite": 53.1,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 82.7,
+        "growth_trend": 60.0,
+        "valuation": 61.2,
+        "sentiment": 58.6,
+        "technical": 20.6,
+        "risk_penalty": 44.3
+      }
+    },
+    {
       "date": "2026-12-12",
       "composite": 53.4,
       "signal": "reduce",

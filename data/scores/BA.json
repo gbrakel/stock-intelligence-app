@@ -2,6 +2,21 @@
   "ticker": "BA",
   "history": [
     {
+      "date": "2026-12-15",
+      "composite": 37.1,
+      "signal": "reduce",
+      "signal_confidence": 0.74,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 40.0,
+        "growth_trend": 60.0,
+        "valuation": 61.5,
+        "sentiment": 53.7,
+        "technical": 15.9,
+        "risk_penalty": 56.2
+      }
+    },
+    {
       "date": "2026-12-12",
       "composite": 38.3,
       "signal": "reduce",
