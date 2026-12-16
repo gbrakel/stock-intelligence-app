@@ -1,17 +1,20 @@
 {
   "ticker": "AMZN",
-  "risk_level": "medium",
-  "overall_risk_score": 45.5,
+  "risk_level": "high",
+  "overall_risk_score": 56.8,
   "factors": {
-    "volatility": 65.3,
+    "volatility": 100.0,
     "debt_burden": 30.0,
     "earnings_consistency": 50.0,
     "cash_burn": 48.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 55.7,
+    "sentiment_stability": 55.9,
     "liquidity": 18.8,
-    "drawdown": 39.3,
+    "drawdown": 100.0,
     "concentration": 40.0
   },
-  "risk_flags": []
+  "risk_flags": [
+    "High volatility (annualized)",
+    "Significant drawdown in last 12 months"
+  ]
 }

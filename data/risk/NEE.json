@@ -1,19 +1,21 @@
 {
   "ticker": "NEE",
-  "risk_level": "medium",
-  "overall_risk_score": 45.1,
+  "risk_level": "high",
+  "overall_risk_score": 60.2,
   "factors": {
-    "volatility": 37.6,
+    "volatility": 100.0,
     "debt_burden": 75.0,
     "earnings_consistency": 50.0,
     "cash_burn": 24.0,
     "sector_risk": 20.0,
     "sentiment_stability": 50.1,
     "liquidity": 50.0,
-    "drawdown": 43.5,
+    "drawdown": 100.0,
     "concentration": 40.0
   },
   "risk_flags": [
-    "Elevated debt-to-equity ratio"
+    "High volatility (annualized)",
+    "Elevated debt-to-equity ratio",
+    "Significant drawdown in last 12 months"
   ]
 }

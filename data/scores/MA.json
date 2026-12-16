@@ -2,6 +2,21 @@
   "ticker": "MA",
   "history": [
     {
+      "date": "2026-12-16",
+      "composite": 51.3,
+      "signal": "reduce",
+      "signal_confidence": 0.71,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 64.2,
+        "growth_trend": 60.0,
+        "valuation": 48.9,
+        "sentiment": 71.0,
+        "technical": 74.9,
+        "risk_penalty": 63.8
+      }
+    },
+    {
       "date": "2026-12-15",
       "composite": 53.8,
       "signal": "reduce",

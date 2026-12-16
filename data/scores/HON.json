@@ -2,6 +2,21 @@
   "ticker": "HON",
   "history": [
     {
+      "date": "2026-12-16",
+      "composite": 54.4,
+      "signal": "hold",
+      "signal_confidence": 0.81,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 71.7,
+        "growth_trend": 50.0,
+        "valuation": 81.2,
+        "sentiment": 71.6,
+        "technical": 74.3,
+        "risk_penalty": 63.5
+      }
+    },
+    {
       "date": "2026-12-15",
       "composite": 54.9,
       "signal": "reduce",
