@@ -2,6 +2,21 @@
   "ticker": "NEE",
   "history": [
     {
+      "date": "2026-12-17",
+      "composite": 65.5,
+      "signal": "reduce",
+      "signal_confidence": 0.52,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 60.0,
+        "valuation": 100.0,
+        "sentiment": 65.2,
+        "technical": 42.4,
+        "risk_penalty": 45.4
+      }
+    },
+    {
       "date": "2026-12-16",
       "composite": 66.5,
       "signal": "buy",

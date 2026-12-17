@@ -2,6 +2,21 @@
   "ticker": "ORCL",
   "history": [
     {
+      "date": "2026-12-17",
+      "composite": 29.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.53,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 28.4,
+        "growth_trend": 40.0,
+        "valuation": 71.0,
+        "sentiment": 56.5,
+        "technical": 27.4,
+        "risk_penalty": 70.5
+      }
+    },
+    {
       "date": "2026-12-16",
       "composite": 34.8,
       "signal": "reduce",

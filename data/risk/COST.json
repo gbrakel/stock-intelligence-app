@@ -1,21 +1,19 @@
 {
   "ticker": "COST",
-  "risk_level": "high",
-  "overall_risk_score": 53.3,
+  "risk_level": "medium",
+  "overall_risk_score": 36.5,
   "factors": {
-    "volatility": 100.0,
+    "volatility": 32.8,
     "debt_burden": 15.0,
     "earnings_consistency": 50.0,
     "cash_burn": 0.0,
     "sector_risk": 25.0,
-    "sentiment_stability": 57.6,
+    "sentiment_stability": 53.6,
     "liquidity": 83.3,
-    "drawdown": 100.0,
+    "drawdown": 36.4,
     "concentration": 40.0
   },
   "risk_flags": [
-    "High volatility (annualized)",
-    "Low relative trading volume",
-    "Significant drawdown in last 12 months"
+    "Low relative trading volume"
   ]
 }
