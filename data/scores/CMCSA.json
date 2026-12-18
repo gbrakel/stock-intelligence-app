@@ -2,6 +2,21 @@
   "ticker": "CMCSA",
   "history": [
     {
+      "date": "2026-12-18",
+      "composite": 57.0,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 72.9,
+        "growth_trend": 48.3,
+        "valuation": 90.0,
+        "sentiment": 67.3,
+        "technical": 66.8,
+        "risk_penalty": 40.8
+      }
+    },
+    {
       "date": "2026-12-17",
       "composite": 53.1,
       "signal": "hold",

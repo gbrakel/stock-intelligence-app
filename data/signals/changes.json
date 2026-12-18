@@ -1,56 +1,206 @@
 [
   {
+    "ticker": "AAPL",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "MSFT",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
     "ticker": "NVDA",
-    "previous_signal": "exit_watch",
+    "previous_signal": "exit",
+    "new_signal": "reduce",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "GOOGL",
+    "previous_signal": "reduce",
     "new_signal": "exit",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "META",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "AMZN",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "TSLA",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
   },
   {
     "ticker": "CRM",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-17"
+    "previous_signal": "exit",
+    "new_signal": "reduce",
+    "date": "2026-12-18"
   },
   {
     "ticker": "ORCL",
+    "previous_signal": "exit_watch",
+    "new_signal": "reduce",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "INTC",
     "previous_signal": "reduce",
     "new_signal": "exit_watch",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
   },
   {
     "ticker": "NOW",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-17"
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "UNH",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "JNJ",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "LLY",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
   },
   {
     "ticker": "ABBV",
+    "previous_signal": "hold",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "TMO",
+    "previous_signal": "hold",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "MA",
     "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-17"
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
   },
   {
     "ticker": "BAC",
-    "previous_signal": "exit_watch",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "BLK",
+    "previous_signal": "hold",
     "new_signal": "reduce",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "WMT",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
   },
   {
     "ticker": "PG",
-    "previous_signal": "hold",
-    "new_signal": "reduce",
-    "date": "2026-12-17"
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "COST",
+    "previous_signal": "reduce",
+    "new_signal": "hold",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "NKE",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "CVX",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "CAT",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "BA",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
   },
   {
     "ticker": "HON",
-    "previous_signal": "hold",
-    "new_signal": "reduce",
-    "date": "2026-12-17"
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
   },
   {
-    "ticker": "NEE",
+    "ticker": "GE",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "DIS",
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "NFLX",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "CMCSA",
+    "previous_signal": "hold",
+    "new_signal": "exit_watch",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "AMT",
     "previous_signal": "buy",
     "new_signal": "reduce",
-    "date": "2026-12-17"
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "LIN",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-18"
+  },
+  {
+    "ticker": "APD",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-18"
   }
 ]

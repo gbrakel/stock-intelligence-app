@@ -1,20 +1,21 @@
 {
   "ticker": "INTC",
   "risk_level": "high",
-  "overall_risk_score": 54.1,
+  "overall_risk_score": 61.0,
   "factors": {
     "volatility": 100.0,
     "debt_burden": 30.0,
-    "earnings_consistency": 50.0,
+    "earnings_consistency": 100.0,
     "cash_burn": 24.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 59.4,
+    "sentiment_stability": 53.9,
     "liquidity": 12.5,
     "drawdown": 100.0,
     "concentration": 40.0
   },
   "risk_flags": [
     "High volatility (annualized)",
+    "Inconsistent earnings across recent quarters",
     "Significant drawdown in last 12 months"
   ]
 }

@@ -1,17 +1,19 @@
 {
   "ticker": "GOOGL",
   "risk_level": "medium",
-  "overall_risk_score": 48.6,
+  "overall_risk_score": 46.2,
   "factors": {
-    "volatility": 68.2,
+    "volatility": 71.2,
     "debt_burden": 15.0,
-    "earnings_consistency": 50.0,
+    "earnings_consistency": 35.0,
     "cash_burn": 48.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 56.5,
+    "sentiment_stability": 50.4,
     "liquidity": 37.5,
     "drawdown": 69.3,
     "concentration": 40.0
   },
-  "risk_flags": []
+  "risk_flags": [
+    "High volatility (annualized)"
+  ]
 }
