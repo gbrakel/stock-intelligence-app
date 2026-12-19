@@ -2,6 +2,21 @@
   "ticker": "KO",
   "history": [
     {
+      "date": "2026-12-19",
+      "composite": 57.9,
+      "signal": "reduce",
+      "signal_confidence": 0.74,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 79.6,
+        "growth_trend": 53.4,
+        "valuation": 62.5,
+        "sentiment": 59.0,
+        "technical": 65.5,
+        "risk_penalty": 26.4
+      }
+    },
+    {
       "date": "2026-12-18",
       "composite": 58.1,
       "signal": "reduce",

@@ -2,6 +2,21 @@
   "ticker": "GS",
   "history": [
     {
+      "date": "2026-12-19",
+      "composite": 45.9,
+      "signal": "exit_watch",
+      "signal_confidence": 0.53,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 58.7,
+        "growth_trend": 42.8,
+        "valuation": 75.6,
+        "sentiment": 59.7,
+        "technical": 75.7,
+        "risk_penalty": 63.3
+      }
+    },
+    {
       "date": "2026-12-18",
       "composite": 43.1,
       "signal": "reduce",

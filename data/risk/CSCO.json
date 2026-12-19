@@ -1,19 +1,20 @@
 {
   "ticker": "CSCO",
-  "risk_level": "medium",
-  "overall_risk_score": 45.2,
+  "risk_level": "high",
+  "overall_risk_score": 50.0,
   "factors": {
-    "volatility": 92.3,
+    "volatility": 100.0,
     "debt_burden": 30.0,
     "earnings_consistency": 10.1,
     "cash_burn": 0.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 49.9,
-    "liquidity": 68.8,
-    "drawdown": 59.5,
+    "sentiment_stability": 52.4,
+    "liquidity": 62.5,
+    "drawdown": 100.0,
     "concentration": 40.0
   },
   "risk_flags": [
-    "High volatility (annualized)"
+    "High volatility (annualized)",
+    "Significant drawdown in last 12 months"
   ]
 }

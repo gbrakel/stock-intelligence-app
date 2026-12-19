@@ -1,16 +1,16 @@
 {
   "ticker": "TSLA",
-  "risk_level": "medium",
-  "overall_risk_score": 47.4,
+  "risk_level": "high",
+  "overall_risk_score": 50.4,
   "factors": {
     "volatility": 100.0,
     "debt_burden": 15.0,
     "earnings_consistency": 20.0,
     "cash_burn": 24.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 50.6,
-    "liquidity": 43.8,
-    "drawdown": 77.9,
+    "sentiment_stability": 52.3,
+    "liquidity": 50.0,
+    "drawdown": 100.0,
     "concentration": 40.0
   },
   "risk_flags": [
