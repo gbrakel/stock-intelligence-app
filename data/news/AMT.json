@@ -2,6 +2,17 @@
   "ticker": "AMT",
   "articles": [
     {
+      "headline": "A Frosty Housing Market",
+      "source": "SeekingAlpha",
+      "url": "https://finnhub.io/api/news?id=fec962e5784f81fd0450b1d80a96a31c04e98e186e41149d37b313dc030fbcc4",
+      "published_at": "2026-12-20T12:50:46",
+      "sentiment": "negative",
+      "sentiment_score": -0.872,
+      "sentiment_confidence": 0.872,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "Top Analyst Reports for Thermo Fisher, Linde & GE Vernova",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=4056a4437ad0010b2aa8c5523cef2cef100e9482782b3ac2d20fab6814f8cfb4",
@@ -537,17 +548,6 @@
       "sentiment": "positive",
       "sentiment_score": 0.94,
       "sentiment_confidence": 0.94,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "American Tower Corporation Announces Proposed Settlement of DISH and EchoStar Litigation Involving $525 million Cash Payment",
-      "source": "Fintel",
-      "url": "https://finnhub.io/api/news?id=603cdadb59f681fa29721dc7cadf7691df865f31eeeea492be1d8c36d5f32bb7",
-      "published_at": "2026-11-23T13:39:23",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.553,
       "relevance_score": 1.0,
       "event_type": null
     }

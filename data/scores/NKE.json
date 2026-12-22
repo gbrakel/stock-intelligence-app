@@ -2,6 +2,21 @@
   "ticker": "NKE",
   "history": [
     {
+      "date": "2026-12-22",
+      "composite": 44.5,
+      "signal": "exit",
+      "signal_confidence": 0.52,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 68.8,
+        "growth_trend": 41.8,
+        "valuation": 82.5,
+        "sentiment": 49.3,
+        "technical": 25.2,
+        "risk_penalty": 48.2
+      }
+    },
+    {
       "date": "2026-12-19",
       "composite": 46.0,
       "signal": "exit",

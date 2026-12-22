@@ -1,20 +1,17 @@
 {
   "ticker": "MSFT",
   "risk_level": "medium",
-  "overall_risk_score": 48.0,
+  "overall_risk_score": 37.4,
   "factors": {
-    "volatility": 100.0,
+    "volatility": 57.5,
     "debt_burden": 15.0,
     "earnings_consistency": 6.8,
     "cash_burn": 0.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 53.3,
+    "sentiment_stability": 56.6,
     "liquidity": 68.8,
-    "drawdown": 100.0,
+    "drawdown": 54.8,
     "concentration": 40.0
   },
-  "risk_flags": [
-    "High volatility (annualized)",
-    "Significant drawdown in last 12 months"
-  ]
+  "risk_flags": []
 }
