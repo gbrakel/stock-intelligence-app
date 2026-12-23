@@ -1,86 +1,80 @@
 [
   {
     "ticker": "NVDA",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-22"
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "GOOGL",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-22"
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "NOW",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-22"
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "JNJ",
-    "previous_signal": "exit_watch",
-    "new_signal": "reduce",
-    "date": "2026-12-22"
-  },
-  {
-    "ticker": "PFE",
-    "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-22"
-  },
-  {
-    "ticker": "MRK",
-    "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-22"
-  },
-  {
-    "ticker": "V",
     "previous_signal": "reduce",
     "new_signal": "exit_watch",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "ticker": "BAC",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-22"
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "GS",
-    "previous_signal": "exit_watch",
-    "new_signal": "reduce",
-    "date": "2026-12-22"
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "KO",
-    "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-22"
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-23"
   },
   {
-    "ticker": "XOM",
-    "previous_signal": "reduce",
-    "new_signal": "hold",
-    "date": "2026-12-22"
+    "ticker": "COST",
+    "previous_signal": "hold",
+    "new_signal": "reduce",
+    "date": "2026-12-23"
+  },
+  {
+    "ticker": "NKE",
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
   },
   {
     "ticker": "CAT",
-    "previous_signal": "exit",
-    "new_signal": "reduce",
-    "date": "2026-12-22"
-  },
-  {
-    "ticker": "BA",
-    "previous_signal": "exit",
+    "previous_signal": "reduce",
     "new_signal": "exit_watch",
-    "date": "2026-12-22"
+    "date": "2026-12-23"
   },
   {
     "ticker": "DIS",
-    "previous_signal": "exit_watch",
-    "new_signal": "reduce",
-    "date": "2026-12-22"
+    "previous_signal": "reduce",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
+  },
+  {
+    "ticker": "NFLX",
+    "previous_signal": "exit",
+    "new_signal": "exit_watch",
+    "date": "2026-12-23"
+  },
+  {
+    "ticker": "NEE",
+    "previous_signal": "reduce",
+    "new_signal": "buy",
+    "date": "2026-12-23"
   }
 ]

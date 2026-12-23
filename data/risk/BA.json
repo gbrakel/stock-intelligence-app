@@ -1,19 +1,20 @@
 {
   "ticker": "BA",
   "risk_level": "high",
-  "overall_risk_score": 62.2,
+  "overall_risk_score": 71.3,
   "factors": {
-    "volatility": 54.2,
+    "volatility": 100.0,
     "debt_burden": 90.0,
     "earnings_consistency": 100.0,
     "cash_burn": 48.0,
     "sector_risk": 40.0,
-    "sentiment_stability": 49.8,
+    "sentiment_stability": 53.6,
     "liquidity": 16.7,
-    "drawdown": 80.9,
+    "drawdown": 100.0,
     "concentration": 40.0
   },
   "risk_flags": [
+    "High volatility (annualized)",
     "Elevated debt-to-equity ratio",
     "Inconsistent earnings across recent quarters",
     "Significant drawdown in last 12 months"

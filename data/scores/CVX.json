@@ -2,6 +2,21 @@
   "ticker": "CVX",
   "history": [
     {
+      "date": "2026-12-23",
+      "composite": 56.8,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 40.7,
+        "valuation": 88.3,
+        "sentiment": 66.4,
+        "technical": 78.0,
+        "risk_penalty": 55.1
+      }
+    },
+    {
       "date": "2026-12-22",
       "composite": 56.5,
       "signal": "exit_watch",
