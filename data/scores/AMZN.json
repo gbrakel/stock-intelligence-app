@@ -2,6 +2,21 @@
   "ticker": "AMZN",
   "history": [
     {
+      "date": "2026-12-24",
+      "composite": 45.2,
+      "signal": "exit_watch",
+      "signal_confidence": 0.51,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 41.3,
+        "growth_trend": 50.1,
+        "valuation": 63.6,
+        "sentiment": 62.1,
+        "technical": 75.9,
+        "risk_penalty": 40.9
+      }
+    },
+    {
       "date": "2026-12-23",
       "composite": 43.8,
       "signal": "exit_watch",

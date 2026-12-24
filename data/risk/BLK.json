@@ -1,21 +1,19 @@
 {
   "ticker": "BLK",
-  "risk_level": "high",
-  "overall_risk_score": 52.6,
+  "risk_level": "medium",
+  "overall_risk_score": 37.8,
   "factors": {
-    "volatility": 100.0,
+    "volatility": 42.2,
     "debt_burden": 15.0,
     "earnings_consistency": 14.2,
     "cash_burn": 24.0,
     "sector_risk": 50.0,
-    "sentiment_stability": 52.8,
+    "sentiment_stability": 50.6,
     "liquidity": 85.7,
-    "drawdown": 100.0,
+    "drawdown": 40.4,
     "concentration": 40.0
   },
   "risk_flags": [
-    "High volatility (annualized)",
-    "Low relative trading volume",
-    "Significant drawdown in last 12 months"
+    "Low relative trading volume"
   ]
 }
