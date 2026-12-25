@@ -1,21 +1,20 @@
 {
   "ticker": "META",
   "risk_level": "high",
-  "overall_risk_score": 57.2,
+  "overall_risk_score": 50.5,
   "factors": {
-    "volatility": 100.0,
+    "volatility": 73.6,
     "debt_burden": 30.0,
     "earnings_consistency": 33.4,
     "cash_burn": 24.0,
     "sector_risk": 55.0,
-    "sentiment_stability": 46.5,
+    "sentiment_stability": 61.8,
     "liquidity": 81.2,
-    "drawdown": 100.0,
+    "drawdown": 57.5,
     "concentration": 40.0
   },
   "risk_flags": [
     "High volatility (annualized)",
-    "Low relative trading volume",
-    "Significant drawdown in last 12 months"
+    "Low relative trading volume"
   ]
 }

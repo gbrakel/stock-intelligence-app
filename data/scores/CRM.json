@@ -2,6 +2,21 @@
   "ticker": "CRM",
   "history": [
     {
+      "date": "2026-12-25",
+      "composite": 38.5,
+      "signal": "reduce",
+      "signal_confidence": 0.72,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 25.0,
+        "growth_trend": 60.5,
+        "valuation": 92.9,
+        "sentiment": 58.1,
+        "technical": 26.1,
+        "risk_penalty": 51.1
+      }
+    },
+    {
       "date": "2026-12-24",
       "composite": 38.8,
       "signal": "reduce",

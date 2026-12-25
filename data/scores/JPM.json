@@ -2,6 +2,21 @@
   "ticker": "JPM",
   "history": [
     {
+      "date": "2026-12-25",
+      "composite": 53.1,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 67.6,
+        "growth_trend": 52.2,
+        "valuation": 78.2,
+        "sentiment": 65.0,
+        "technical": 48.8,
+        "risk_penalty": 39.3
+      }
+    },
+    {
       "date": "2026-12-24",
       "composite": 52.7,
       "signal": "reduce",
