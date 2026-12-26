@@ -2,6 +2,17 @@
   "ticker": "PEP",
   "articles": [
     {
+      "headline": "Better Dividend Stock: McCormick vs. PepsiCo",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=60f8faa19d4931db9bb72c457b560f1253674556c96985bd6de5a981b648f585",
+      "published_at": "2026-12-25T17:36:57",
+      "sentiment": "positive",
+      "sentiment_score": 0.909,
+      "sentiment_confidence": 0.909,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "PepsiCo (PEP) Laps the Stock Market: Here's Why",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=578d7693db94c1bc230c57cd1a0f147e18ee688925ea29015af82ff3f02b24f9",
@@ -31,6 +42,17 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.943,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "11 Of 11 Sectors Rise In Thursday Trading As Communication Services Leads",
+      "source": "Benzinga",
+      "url": "https://finnhub.io/api/news?id=dd3c69e829c04f4fea9cca8f215a9a2031893fecfb20adf9e150e66cdc393133",
+      "published_at": "2026-12-24T12:00:19",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.494,
       "relevance_score": 1.0,
       "event_type": null
     },
@@ -526,28 +548,6 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.908,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Celsius Is Down 40% From Its February High. Is It Time to Sell, or Load Up?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5a59d2d969a3dc99eeae9e59834605b4e45f686727f08c1246721be787f81b21",
-      "published_at": "2026-12-19T20:36:57",
-      "sentiment": "negative",
-      "sentiment_score": -0.946,
-      "sentiment_confidence": 0.946,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=99b4b4a8d4ff3c460c55ae1ef881db127a84d58d40e53b287e9dfecf67f3cf5c",
-      "published_at": "2026-12-19T19:08:16",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.934,
       "relevance_score": 1.0,
       "event_type": null
     }

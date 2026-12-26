@@ -2,6 +2,21 @@
   "ticker": "ABBV",
   "history": [
     {
+      "date": "2026-12-26",
+      "composite": 50.4,
+      "signal": "exit_watch",
+      "signal_confidence": 0.68,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 63.2,
+        "growth_trend": 50.7,
+        "valuation": 57.5,
+        "sentiment": 60.4,
+        "technical": 72.2,
+        "risk_penalty": 41.8
+      }
+    },
+    {
       "date": "2026-12-25",
       "composite": 50.4,
       "signal": "exit_watch",

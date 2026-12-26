@@ -2,6 +2,21 @@
   "ticker": "XOM",
   "history": [
     {
+      "date": "2026-12-26",
+      "composite": 61.3,
+      "signal": "hold",
+      "signal_confidence": 0.62,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 57.3,
+        "valuation": 78.3,
+        "sentiment": 68.7,
+        "technical": 55.5,
+        "risk_penalty": 34.1
+      }
+    },
+    {
       "date": "2026-12-25",
       "composite": 61.2,
       "signal": "hold",

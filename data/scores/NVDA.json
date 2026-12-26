@@ -2,6 +2,21 @@
   "ticker": "NVDA",
   "history": [
     {
+      "date": "2026-12-26",
+      "composite": 58.7,
+      "signal": "exit",
+      "signal_confidence": 0.71,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 87.5,
+        "growth_trend": 74.3,
+        "valuation": 83.9,
+        "sentiment": 54.2,
+        "technical": 17.1,
+        "risk_penalty": 46.9
+      }
+    },
+    {
       "date": "2026-12-25",
       "composite": 60.2,
       "signal": "exit",
