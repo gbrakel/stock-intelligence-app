@@ -2,6 +2,21 @@
   "ticker": "CAT",
   "history": [
     {
+      "date": "2026-12-29",
+      "composite": 52.8,
+      "signal": "reduce",
+      "signal_confidence": 0.76,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 79.2,
+        "growth_trend": 58.3,
+        "valuation": 77.5,
+        "sentiment": 59.7,
+        "technical": 23.3,
+        "risk_penalty": 50.7
+      }
+    },
+    {
       "date": "2026-12-26",
       "composite": 52.8,
       "signal": "reduce",

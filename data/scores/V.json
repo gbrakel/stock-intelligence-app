@@ -2,6 +2,21 @@
   "ticker": "V",
   "history": [
     {
+      "date": "2026-12-29",
+      "composite": 60.0,
+      "signal": "reduce",
+      "signal_confidence": 0.67,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 79.7,
+        "growth_trend": 56.7,
+        "valuation": 47.7,
+        "sentiment": 67.9,
+        "technical": 81.0,
+        "risk_penalty": 30.5
+      }
+    },
+    {
       "date": "2026-12-26",
       "composite": 60.7,
       "signal": "reduce",

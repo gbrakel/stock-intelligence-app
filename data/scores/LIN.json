@@ -2,6 +2,21 @@
   "ticker": "LIN",
   "history": [
     {
+      "date": "2026-12-29",
+      "composite": 62.9,
+      "signal": "reduce",
+      "signal_confidence": 0.57,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 95.0,
+        "growth_trend": 52.0,
+        "valuation": 81.7,
+        "sentiment": 56.9,
+        "technical": 60.9,
+        "risk_penalty": 28.1
+      }
+    },
+    {
       "date": "2026-12-26",
       "composite": 63.8,
       "signal": "reduce",

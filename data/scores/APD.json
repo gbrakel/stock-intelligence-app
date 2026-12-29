@@ -2,6 +2,21 @@
   "ticker": "APD",
   "history": [
     {
+      "date": "2026-12-29",
+      "composite": 50.8,
+      "signal": "reduce",
+      "signal_confidence": 0.69,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 74.4,
+        "growth_trend": 58.0,
+        "valuation": 85.0,
+        "sentiment": 42.6,
+        "technical": 54.9,
+        "risk_penalty": 56.7
+      }
+    },
+    {
       "date": "2026-12-26",
       "composite": 53.6,
       "signal": "reduce",
