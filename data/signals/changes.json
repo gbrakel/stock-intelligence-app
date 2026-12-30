@@ -1,44 +1,26 @@
 [
   {
-    "ticker": "GOOGL",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-29"
-  },
-  {
-    "ticker": "INTC",
-    "previous_signal": "exit_watch",
-    "new_signal": "exit",
-    "date": "2026-12-29"
-  },
-  {
-    "ticker": "CSCO",
+    "ticker": "PFE",
     "previous_signal": "hold",
     "new_signal": "reduce",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "ticker": "MRK",
-    "previous_signal": "hold",
-    "new_signal": "reduce",
-    "date": "2026-12-29"
-  },
-  {
-    "ticker": "JPM",
-    "previous_signal": "hold",
-    "new_signal": "reduce",
-    "date": "2026-12-29"
-  },
-  {
-    "ticker": "BLK",
+    "ticker": "PEP",
     "previous_signal": "reduce",
     "new_signal": "exit_watch",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
   },
   {
-    "ticker": "DIS",
+    "ticker": "MCD",
     "previous_signal": "reduce",
     "new_signal": "exit_watch",
-    "date": "2026-12-29"
+    "date": "2026-12-30"
+  },
+  {
+    "ticker": "CAT",
+    "previous_signal": "reduce",
+    "new_signal": "exit",
+    "date": "2026-12-30"
   }
 ]

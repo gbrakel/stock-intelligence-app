@@ -5,9 +5,9 @@
     "severity": 0.55,
     "triggers": [
       "Operating margin compressed for 2 consecutive quarters",
-      "12 negative articles in last 48 hours"
+      "9 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "MSFT",
@@ -18,7 +18,7 @@
       "Operating margin compressed for 2 consecutive quarters",
       "11 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "NVDA",
@@ -26,11 +26,11 @@
     "severity": 0.45,
     "triggers": [
       "Debt-to-equity increased 165% over recent quarters",
-      "15 negative articles in last 48 hours",
+      "14 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 27% over 3 months"
+      "Underperforming sector by 26% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "GOOGL",
@@ -39,10 +39,10 @@
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
       "Operating margin compressed for 2 consecutive quarters",
-      "7 negative articles in last 48 hours",
+      "21 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "META",
@@ -52,9 +52,9 @@
       "EPS declined in 2 of last 3 quarters",
       "Revenue growth decelerating for 2 consecutive periods",
       "Operating margin compressed for 3 consecutive quarters",
-      "6 negative articles in last 48 hours"
+      "14 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "AMZN",
@@ -62,9 +62,9 @@
     "severity": 0.5,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
-      "8 negative articles in last 48 hours"
+      "15 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "TSLA",
@@ -75,7 +75,7 @@
       "Operating margin compressed for 2 consecutive quarters",
       "13 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "AMD",
@@ -83,29 +83,30 @@
     "severity": 0.5,
     "triggers": [
       "Debt-to-equity increased 117% over recent quarters",
-      "19 negative articles in last 48 hours"
+      "11 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "CRM",
     "signal": "reduce",
-    "severity": 0.4,
+    "severity": 0.43,
     "triggers": [
+      "8 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
       "Underperforming sector by 20% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "ORCL",
     "signal": "reduce",
     "severity": 0.45,
     "triggers": [
-      "6 negative articles in last 48 hours",
+      "16 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "ADBE",
@@ -115,7 +116,7 @@
       "Revenue growth decelerating for 2 consecutive periods",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "INTC",
@@ -124,10 +125,10 @@
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
       "Revenue growth decelerating for 2 consecutive periods",
-      "13 negative articles in last 48 hours",
-      "Underperforming sector by 39% over 3 months"
+      "22 negative articles in last 48 hours",
+      "Underperforming sector by 40% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "AVGO",
@@ -136,7 +137,7 @@
     "triggers": [
       "10 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "CSCO",
@@ -145,29 +146,31 @@
     "triggers": [
       "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "NOW",
     "signal": "exit",
-    "severity": 0.47,
+    "severity": 0.48,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
       "Debt-to-equity increased 210% over recent quarters",
+      "4 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
       "Underperforming sector by 28% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "UNH",
     "signal": "exit_watch",
-    "severity": 0.6,
+    "severity": 0.57,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "Operating margin compressed for 2 consecutive quarters"
+      "Operating margin compressed for 2 consecutive quarters",
+      "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "JNJ",
@@ -176,36 +179,47 @@
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "LLY",
     "signal": "exit_watch",
-    "severity": 0.55,
+    "severity": 0.53,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "Revenue growth decelerating for 2 consecutive periods"
+      "Revenue growth decelerating for 2 consecutive periods",
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
+  },
+  {
+    "ticker": "PFE",
+    "signal": "reduce",
+    "severity": 0.5,
+    "triggers": [
+      "4 negative articles in last 48 hours"
+    ],
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "ABBV",
     "signal": "exit_watch",
-    "severity": 0.55,
+    "severity": 0.53,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
-      "Operating margin compressed for 2 consecutive quarters"
+      "Operating margin compressed for 2 consecutive quarters",
+      "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "MRK",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "3 negative articles in last 48 hours"
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "TMO",
@@ -215,7 +229,7 @@
       "EPS declined in 2 of last 3 quarters",
       "Revenue growth decelerating for 2 consecutive periods"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "JPM",
@@ -224,7 +238,7 @@
     "triggers": [
       "5 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "V",
@@ -233,7 +247,7 @@
     "triggers": [
       "Operating margin compressed for 2 consecutive quarters"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "MA",
@@ -243,7 +257,7 @@
       "Revenue growth decelerating for 2 consecutive periods",
       "Debt-to-equity increased 26% over recent quarters"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "BAC",
@@ -253,19 +267,20 @@
       "Revenue growth decelerating for 2 consecutive periods",
       "3 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 17% over 3 months"
+      "Underperforming sector by 18% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "GS",
     "signal": "reduce",
-    "severity": 0.45,
+    "severity": 0.47,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
+      "3 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "BLK",
@@ -273,9 +288,9 @@
     "severity": 0.55,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "3 negative articles in last 48 hours"
+      "5 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "WMT",
@@ -283,9 +298,9 @@
     "severity": 0.5,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
-      "7 negative articles in last 48 hours"
+      "9 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "PG",
@@ -295,34 +310,36 @@
       "EPS declined in 2 of last 3 quarters",
       "Operating margin compressed for 2 consecutive quarters"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "PEP",
-    "signal": "reduce",
+    "signal": "exit_watch",
     "severity": 0.5,
     "triggers": [
-      "Revenue growth decelerating for 2 consecutive periods"
+      "Revenue growth decelerating for 2 consecutive periods",
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "COST",
     "signal": "reduce",
     "severity": 0.5,
     "triggers": [
-      "3 negative articles in last 48 hours"
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "MCD",
-    "signal": "reduce",
+    "signal": "exit_watch",
     "severity": 0.5,
     "triggers": [
-      "Revenue growth decelerating for 2 consecutive periods"
+      "Revenue growth decelerating for 2 consecutive periods",
+      "4 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "NKE",
@@ -331,32 +348,34 @@
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
       "Operating margin compressed for 2 consecutive quarters",
-      "5 negative articles in last 48 hours",
+      "9 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
       "Underperforming sector by 17% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "CVX",
     "signal": "exit_watch",
-    "severity": 0.6,
+    "severity": 0.57,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "Operating margin compressed for 2 consecutive quarters"
+      "Operating margin compressed for 2 consecutive quarters",
+      "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "CAT",
-    "signal": "reduce",
-    "severity": 0.43,
+    "signal": "exit",
+    "severity": 0.45,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
+      "3 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 27% over 3 months"
+      "Underperforming sector by 26% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "BA",
@@ -368,7 +387,7 @@
       "3 negative articles in last 48 hours",
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "HON",
@@ -378,7 +397,7 @@
       "Revenue growth decelerating for 2 consecutive periods",
       "Operating margin compressed for 2 consecutive quarters"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "GE",
@@ -388,7 +407,7 @@
       "EPS declined in 2 of last 3 quarters",
       "Revenue growth decelerating for 2 consecutive periods"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "DIS",
@@ -396,9 +415,9 @@
     "severity": 0.55,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "4 negative articles in last 48 hours"
+      "6 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "NFLX",
@@ -406,21 +425,22 @@
     "severity": 0.45,
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods",
-      "3 negative articles in last 48 hours",
+      "5 negative articles in last 48 hours",
       "Price below declining 200-day SMA",
-      "Underperforming sector by 25% over 3 months"
+      "Underperforming sector by 26% over 3 months"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "CMCSA",
     "signal": "exit_watch",
-    "severity": 0.55,
+    "severity": 0.53,
     "triggers": [
       "EPS declined in 2 of last 3 quarters",
-      "Revenue growth decelerating for 2 consecutive periods"
+      "Revenue growth decelerating for 2 consecutive periods",
+      "3 negative articles in last 48 hours"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "NEE",
@@ -429,7 +449,7 @@
     "triggers": [
       "Price below declining 200-day SMA"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "AMT",
@@ -438,7 +458,7 @@
     "triggers": [
       "Operating margin compressed for 2 consecutive quarters"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "LIN",
@@ -447,7 +467,7 @@
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   },
   {
     "ticker": "APD",
@@ -456,6 +476,6 @@
     "triggers": [
       "Revenue growth decelerating for 2 consecutive periods"
     ],
-    "detected_at": "2026-12-29"
+    "detected_at": "2026-12-30"
   }
 ]

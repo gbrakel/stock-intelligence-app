@@ -2,6 +2,21 @@
   "ticker": "UNP",
   "history": [
     {
+      "date": "2026-12-30",
+      "composite": 57.7,
+      "signal": "hold",
+      "signal_confidence": 0.74,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 73.7,
+        "growth_trend": 60.6,
+        "valuation": 65.5,
+        "sentiment": 62.0,
+        "technical": 63.3,
+        "risk_penalty": 32.5
+      }
+    },
+    {
       "date": "2026-12-29",
       "composite": 57.7,
       "signal": "hold",

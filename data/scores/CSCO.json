@@ -2,6 +2,21 @@
   "ticker": "CSCO",
   "history": [
     {
+      "date": "2026-12-30",
+      "composite": 57.7,
+      "signal": "reduce",
+      "signal_confidence": 0.74,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 63.1,
+        "growth_trend": 75.1,
+        "valuation": 42.0,
+        "sentiment": 65.6,
+        "technical": 89.2,
+        "risk_penalty": 41.4
+      }
+    },
+    {
       "date": "2026-12-29",
       "composite": 56.9,
       "signal": "reduce",

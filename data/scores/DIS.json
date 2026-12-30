@@ -2,6 +2,21 @@
   "ticker": "DIS",
   "history": [
     {
+      "date": "2026-12-30",
+      "composite": 58.2,
+      "signal": "exit_watch",
+      "signal_confidence": 0.73,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 71.2,
+        "growth_trend": 55.4,
+        "valuation": 73.8,
+        "sentiment": 65.2,
+        "technical": 83.1,
+        "risk_penalty": 38.4
+      }
+    },
+    {
       "date": "2026-12-29",
       "composite": 58.8,
       "signal": "exit_watch",
