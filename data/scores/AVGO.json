@@ -2,6 +2,21 @@
   "ticker": "AVGO",
   "history": [
     {
+      "date": "2026-12-31",
+      "composite": 53.6,
+      "signal": "reduce",
+      "signal_confidence": 0.78,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 62.5,
+        "growth_trend": 81.6,
+        "valuation": 46.0,
+        "sentiment": 49.3,
+        "technical": 72.6,
+        "risk_penalty": 48.8
+      }
+    },
+    {
       "date": "2026-12-30",
       "composite": 55.0,
       "signal": "reduce",

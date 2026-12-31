@@ -2,6 +2,21 @@
   "ticker": "PG",
   "history": [
     {
+      "date": "2026-12-31",
+      "composite": 57.4,
+      "signal": "exit_watch",
+      "signal_confidence": 0.75,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 71.2,
+        "growth_trend": 50.1,
+        "valuation": 68.3,
+        "sentiment": 68.3,
+        "technical": 75.3,
+        "risk_penalty": 30.3
+      }
+    },
+    {
       "date": "2026-12-30",
       "composite": 58.1,
       "signal": "exit_watch",

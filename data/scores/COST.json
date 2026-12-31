@@ -2,6 +2,21 @@
   "ticker": "COST",
   "history": [
     {
+      "date": "2026-12-31",
+      "composite": 62.1,
+      "signal": "hold",
+      "signal_confidence": 0.6,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 73.6,
+        "valuation": 44.2,
+        "sentiment": 63.2,
+        "technical": 68.6,
+        "risk_penalty": 34.5
+      }
+    },
+    {
       "date": "2026-12-30",
       "composite": 61.4,
       "signal": "reduce",

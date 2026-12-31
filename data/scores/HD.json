@@ -2,6 +2,21 @@
   "ticker": "HD",
   "history": [
     {
+      "date": "2026-12-31",
+      "composite": 56.9,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 80.0,
+        "growth_trend": 49.2,
+        "valuation": 76.2,
+        "sentiment": 65.8,
+        "technical": 64.3,
+        "risk_penalty": 44.2
+      }
+    },
+    {
       "date": "2026-12-30",
       "composite": 58.5,
       "signal": "hold",
