@@ -1,0 +1,1963 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T04:08:14.401913",
+  "rankings": [
+    {
+      "ticker": "AMT",
+      "name": "American Tower Corp.",
+      "sector": "Real Estate",
+      "composite_score": 69.9,
+      "signal": "reduce",
+      "signal_confidence": 0.66,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 56.7,
+        "valuation": 100.0,
+        "sentiment": 66.8,
+        "technical": 80.6,
+        "risk_penalty": 37.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 27.5%",
+          "[Valuation] High PEG ratio of 5.29",
+          "[Technical] RSI at 71 (overbought zone)"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio"
+        ],
+        "changes": [
+          "Signal overridden from Buy due to exit triggers"
+        ],
+        "exit_warnings": [
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "AMT scores 70/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 195.84,
+      "price_change_pct": -0.47,
+      "rank": 1
+    },
+    {
+      "ticker": "NEE",
+      "name": "NextEra Energy",
+      "sector": "Utilities",
+      "composite_score": 68.9,
+      "signal": "reduce",
+      "signal_confidence": 0.63,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 69.1,
+        "valuation": 100.0,
+        "sentiment": 63.2,
+        "technical": 48.5,
+        "risk_penalty": 39.4
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 59.0%",
+          "[Valuation] Low P/E of 14.8",
+          "[Growth] Revenue growth is decelerating QoQ"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio"
+        ],
+        "changes": [
+          "Signal overridden from Buy due to exit triggers"
+        ],
+        "exit_warnings": [
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "NEE scores 69/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 82.25,
+      "price_change_pct": -1.05,
+      "rank": 2
+    },
+    {
+      "ticker": "WMT",
+      "name": "Walmart Inc.",
+      "sector": "Consumer Staples",
+      "composite_score": 65.0,
+      "signal": "exit_watch",
+      "signal_confidence": 0.5,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 100.0,
+        "growth_trend": 57.1,
+        "valuation": 70.0,
+        "sentiment": 59.1,
+        "technical": 65.8,
+        "risk_penalty": 30.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Average fundamental metrics",
+          "[Valuation] High P/E of 47.0",
+          "[Technical] Outperforming benchmark by 24% over 3 months"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Buy due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 4 negative articles in last 48 hours"
+        ],
+        "summary": "WMT scores 65/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 123.21,
+      "price_change_pct": -0.07,
+      "rank": 3
+    },
+    {
+      "ticker": "COST",
+      "name": "Costco Wholesale",
+      "sector": "Consumer Staples",
+      "composite_score": 61.9,
+      "signal": "reduce",
+      "signal_confidence": 0.6,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 73.6,
+        "valuation": 44.2,
+        "sentiment": 62.7,
+        "technical": 67.4,
+        "risk_penalty": 34.6
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Average fundamental metrics",
+          "[Growth] Revenue growth is accelerating QoQ",
+          "[Technical] Outperforming benchmark by 23% over 3 months"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal changed from Hold to Reduce",
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 3 negative articles in last 48 hours"
+        ],
+        "summary": "COST scores 62/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 1051.37,
+      "price_change_pct": -0.23,
+      "rank": 4
+    },
+    {
+      "ticker": "MCD",
+      "name": "McDonald's Corp.",
+      "sector": "Consumer Discretionary",
+      "composite_score": 61.0,
+      "signal": "exit_watch",
+      "signal_confidence": 0.63,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 84.3,
+        "growth_trend": 61.6,
+        "valuation": 66.2,
+        "sentiment": 60.5,
+        "technical": 72.2,
+        "risk_penalty": 37.4
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Negative ROE of -724.8%",
+          "[Technical] Trading 5% above 50-day SMA",
+          "[Valuation] High PEG ratio of 4.20"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 3 negative articles in last 48 hours"
+        ],
+        "summary": "MCD scores 61/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 288.55,
+      "price_change_pct": -0.06,
+      "rank": 5
+    },
+    {
+      "ticker": "XOM",
+      "name": "Exxon Mobil Corp.",
+      "sector": "Energy",
+      "composite_score": 60.2,
+      "signal": "reduce",
+      "signal_confidence": 0.66,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 57.3,
+        "valuation": 78.3,
+        "sentiment": 60.5,
+        "technical": 60.1,
+        "risk_penalty": 33.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Low debt-to-equity ratio of 0.13",
+          "[Valuation] Forward P/E suggests improving earnings outlook",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 6 negative articles in last 48 hours"
+        ],
+        "summary": "XOM scores 60/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 163.73,
+      "price_change_pct": 1.19,
+      "rank": 6
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde plc",
+      "sector": "Materials",
+      "composite_score": 59.8,
+      "signal": "reduce",
+      "signal_confidence": 0.67,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 95.0,
+        "growth_trend": 52.0,
+        "valuation": 81.7,
+        "sentiment": 44.0,
+        "technical": 55.9,
+        "risk_penalty": 28.1
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 18.0%",
+          "[Valuation] Forward P/E suggests improving earnings outlook"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods"
+        ],
+        "summary": "LIN scores 60/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 499.12,
+      "price_change_pct": -1.41,
+      "rank": 7
+    },
+    {
+      "ticker": "KO",
+      "name": "Coca-Cola Co.",
+      "sector": "Consumer Staples",
+      "composite_score": 59.5,
+      "signal": "hold",
+      "signal_confidence": 0.68,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 79.6,
+        "growth_trend": 53.4,
+        "valuation": 62.5,
+        "sentiment": 68.7,
+        "technical": 62.6,
+        "risk_penalty": 26.7
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 30.0%",
+          "[Sentiment] 14/18 recent articles are positive",
+          "[Technical] Outperforming benchmark by 15% over 3 months"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal changed from Reduce to Hold"
+        ],
+        "exit_warnings": [],
+        "summary": "KO scores 60/100 \u2014 currently a Hold. Risk level: Medium."
+      },
+      "price": 93.24,
+      "price_change_pct": -0.92,
+      "rank": 8
+    },
+    {
+      "ticker": "V",
+      "name": "Visa Inc.",
+      "sector": "Financials",
+      "composite_score": 59.2,
+      "signal": "reduce",
+      "signal_confidence": 0.69,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 79.7,
+        "growth_trend": 56.7,
+        "valuation": 47.7,
+        "sentiment": 67.3,
+        "technical": 74.0,
+        "risk_penalty": 29.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 49.4%",
+          "[Technical] Outperforming benchmark by 26% over 3 months",
+          "[Sentiment] 14/19 recent articles are positive"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "V scores 59/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 434.24,
+      "price_change_pct": -2.0,
+      "rank": 9
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA Corp.",
+      "sector": "Technology",
+      "composite_score": 58.9,
+      "signal": "exit",
+      "signal_confidence": 0.7,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 87.5,
+        "growth_trend": 74.3,
+        "valuation": 83.9,
+        "sentiment": 57.6,
+        "technical": 14.5,
+        "risk_penalty": 48.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Average fundamental metrics",
+          "[Valuation] Low P/E of 14.7",
+          "[Growth] Revenue growth is accelerating QoQ"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 16% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "debt_stress: Debt-to-equity increased 165% over recent quarters",
+          "negative_news_cluster: 15 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 27% over 3 months"
+        ],
+        "summary": "NVDA scores 59/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 134.85,
+      "price_change_pct": -1.33,
+      "rank": 10
+    },
+    {
+      "ticker": "HD",
+      "name": "Home Depot",
+      "sector": "Consumer Discretionary",
+      "composite_score": 57.4,
+      "signal": "reduce",
+      "signal_confidence": 0.75,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 49.2,
+        "valuation": 76.2,
+        "sentiment": 63.5,
+        "technical": 60.2,
+        "risk_penalty": 41.4
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Strong ROE of 20.5%",
+          "[Valuation] High PEG ratio of 229.24",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 5 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "HD scores 57/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 319.86,
+      "price_change_pct": -1.43,
+      "rank": 11
+    },
+    {
+      "ticker": "PG",
+      "name": "Procter & Gamble",
+      "sector": "Consumer Staples",
+      "composite_score": 56.9,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 71.2,
+        "growth_trend": 50.1,
+        "valuation": 68.3,
+        "sentiment": 67.7,
+        "technical": 72.2,
+        "risk_penalty": 30.2
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Outperforming benchmark by 26% over 3 months",
+          "[Fundamentals] Healthy net margin of 20.3%",
+          "[Valuation] High PEG ratio of 6.62"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "PG scores 57/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 172.63,
+      "price_change_pct": -0.7,
+      "rank": 12
+    },
+    {
+      "ticker": "CVX",
+      "name": "Chevron Corp.",
+      "sector": "Energy",
+      "composite_score": 56.9,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 40.7,
+        "valuation": 88.3,
+        "sentiment": 61.2,
+        "technical": 67.1,
+        "risk_penalty": 40.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Attractive PEG ratio of 0.73",
+          "[Fundamentals] Healthy net margin of 15.2%",
+          "[Technical] Outperforming benchmark by 11% over 3 months"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters",
+          "negative_news_cluster: 4 negative articles in last 48 hours"
+        ],
+        "summary": "CVX scores 57/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 215.87,
+      "price_change_pct": 1.29,
+      "rank": 13
+    },
+    {
+      "ticker": "DIS",
+      "name": "Walt Disney Co.",
+      "sector": "Communication",
+      "composite_score": 56.9,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 71.2,
+        "growth_trend": 55.4,
+        "valuation": 73.8,
+        "sentiment": 60.9,
+        "technical": 78.6,
+        "risk_penalty": 38.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Trading 8% above 50-day SMA",
+          "[Valuation] Forward P/E suggests improving earnings outlook",
+          "[Fundamentals] Low debt-to-equity ratio of 0.40"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "negative_news_cluster: 3 negative articles in last 48 hours"
+        ],
+        "summary": "DIS scores 57/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 133.12,
+      "price_change_pct": -1.29,
+      "rank": 14
+    },
+    {
+      "ticker": "CSCO",
+      "name": "Cisco Systems",
+      "sector": "Technology",
+      "composite_score": 56.8,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 63.1,
+        "growth_trend": 75.1,
+        "valuation": 42.0,
+        "sentiment": 61.5,
+        "technical": 86.5,
+        "risk_penalty": 40.3
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Trading 22% above 50-day SMA",
+          "[Growth] Strong YoY revenue growth of 24%",
+          "[Fundamentals] Healthy net margin of 24.6%"
+        ],
+        "risks": [
+          "High volatility (annualized)"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 7 negative articles in last 48 hours"
+        ],
+        "summary": "CSCO scores 57/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 134.31,
+      "price_change_pct": -2.23,
+      "rank": 15
+    },
+    {
+      "ticker": "MRK",
+      "name": "Merck & Co.",
+      "sector": "Healthcare",
+      "composite_score": 56.8,
+      "signal": "hold",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 77.7,
+        "growth_trend": 66.2,
+        "valuation": 60.0,
+        "sentiment": 62.8,
+        "technical": 52.8,
+        "risk_penalty": 45.7
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 28.0%",
+          "[Growth] Revenue growth is accelerating QoQ",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "Inconsistent earnings across recent quarters"
+        ],
+        "changes": [
+          "Signal changed from Reduce to Hold"
+        ],
+        "exit_warnings": [],
+        "summary": "MRK scores 57/100 \u2014 currently a Hold. Risk level: Medium."
+      },
+      "price": 137.39,
+      "price_change_pct": 0.14,
+      "rank": 16
+    },
+    {
+      "ticker": "UNP",
+      "name": "Union Pacific Corp.",
+      "sector": "Industrials",
+      "composite_score": 56.2,
+      "signal": "hold",
+      "signal_confidence": 0.79,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 73.7,
+        "growth_trend": 60.6,
+        "valuation": 61.3,
+        "sentiment": 59.1,
+        "technical": 58.7,
+        "risk_penalty": 32.2
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 28.8%",
+          "[Valuation] High PEG ratio of 3.47",
+          "[Growth] Revenue growth is decelerating QoQ"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "No significant changes from previous day"
+        ],
+        "exit_warnings": [],
+        "summary": "UNP scores 56/100 \u2014 currently a Hold. Risk level: Medium."
+      },
+      "price": 288.77,
+      "price_change_pct": -0.83,
+      "rank": 17
+    },
+    {
+      "ticker": "CMCSA",
+      "name": "Comcast Corp.",
+      "sector": "Communication",
+      "composite_score": 56.2,
+      "signal": "exit_watch",
+      "signal_confidence": 0.79,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 72.9,
+        "growth_trend": 48.3,
+        "valuation": 90.0,
+        "sentiment": 57.2,
+        "technical": 80.0,
+        "risk_penalty": 41.4
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 8.7",
+          "[Technical] Trading 8% above 50-day SMA",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 4 negative articles in last 48 hours"
+        ],
+        "summary": "CMCSA scores 56/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 27.275,
+      "price_change_pct": -0.35,
+      "rank": 18
+    },
+    {
+      "ticker": "MSFT",
+      "name": "Microsoft Corp.",
+      "sector": "Technology",
+      "composite_score": 56.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.8,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 83.3,
+        "growth_trend": 56.2,
+        "valuation": 54.7,
+        "sentiment": 63.6,
+        "technical": 43.6,
+        "risk_penalty": 36.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 39.7%",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters",
+          "negative_news_cluster: 10 negative articles in last 48 hours"
+        ],
+        "summary": "MSFT scores 56/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 457.31,
+      "price_change_pct": -1.05,
+      "rank": 19
+    },
+    {
+      "ticker": "NFLX",
+      "name": "Netflix Inc.",
+      "sector": "Communication",
+      "composite_score": 56.1,
+      "signal": "exit",
+      "signal_confidence": 0.8,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 85.4,
+        "growth_trend": 63.7,
+        "valuation": 61.2,
+        "sentiment": 52.5,
+        "technical": 36.5,
+        "risk_penalty": 38.0
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 28.5%",
+          "[Growth] EPS trending upward over recent quarters",
+          "[Valuation] Attractive PEG ratio of 0.70"
+        ],
+        "risks": [
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 18% below 200-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 8 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 25% over 3 months"
+        ],
+        "summary": "NFLX scores 56/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 62.34,
+      "price_change_pct": 0.1,
+      "rank": 20
+    },
+    {
+      "ticker": "PEP",
+      "name": "PepsiCo Inc.",
+      "sector": "Consumer Staples",
+      "composite_score": 55.7,
+      "signal": "reduce",
+      "signal_confidence": 0.81,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 66.7,
+        "growth_trend": 57.6,
+        "valuation": 88.3,
+        "sentiment": 62.7,
+        "technical": 57.5,
+        "risk_penalty": 39.0
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] High PEG ratio of 2.79",
+          "[Fundamentals] High debt-to-equity ratio of 2.31",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods"
+        ],
+        "summary": "PEP scores 56/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 139.26,
+      "price_change_pct": 0.35,
+      "rank": 21
+    },
+    {
+      "ticker": "AVGO",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "composite_score": 55.2,
+      "signal": "reduce",
+      "signal_confidence": 0.83,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 62.5,
+        "growth_trend": 81.6,
+        "valuation": 46.0,
+        "sentiment": 58.3,
+        "technical": 71.7,
+        "risk_penalty": 48.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Growth] Revenue growth is decelerating QoQ",
+          "[Technical] Trading 13% above 50-day SMA",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Significant drawdown in last 12 months"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 10 negative articles in last 48 hours"
+        ],
+        "summary": "AVGO scores 55/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 386.85,
+      "price_change_pct": -1.74,
+      "rank": 22
+    },
+    {
+      "ticker": "MA",
+      "name": "Mastercard Inc.",
+      "sector": "Financials",
+      "composite_score": 54.3,
+      "signal": "exit_watch",
+      "signal_confidence": 0.81,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 66.4,
+        "growth_trend": 60.5,
+        "valuation": 48.9,
+        "sentiment": 64.4,
+        "technical": 75.6,
+        "risk_penalty": 40.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Outperforming benchmark by 26% over 3 months",
+          "[Fundamentals] Strong ROE of 68.7%",
+          "[Sentiment] 15/21 recent articles are positive"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "debt_stress: Debt-to-equity increased 26% over recent quarters"
+        ],
+        "summary": "MA scores 54/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 663.6,
+      "price_change_pct": -1.91,
+      "rank": 23
+    },
+    {
+      "ticker": "GE",
+      "name": "GE Aerospace",
+      "sector": "Industrials",
+      "composite_score": 53.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 76.5,
+        "growth_trend": 47.5,
+        "valuation": 49.3,
+        "sentiment": 59.1,
+        "technical": 70.6,
+        "risk_penalty": 36.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 16.2%",
+          "[Technical] Recent golden cross (50 SMA crossed above 200 SMA)"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 5 negative articles in last 48 hours"
+        ],
+        "summary": "GE scores 53/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 340.96,
+      "price_change_pct": -2.98,
+      "rank": 24
+    },
+    {
+      "ticker": "APD",
+      "name": "Air Products & Chemicals",
+      "sector": "Materials",
+      "composite_score": 52.8,
+      "signal": "reduce",
+      "signal_confidence": 0.76,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 74.4,
+        "growth_trend": 58.0,
+        "valuation": 85.0,
+        "sentiment": 54.8,
+        "technical": 50.1,
+        "risk_penalty": 56.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] High P/E of 123.0",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "Inconsistent earnings across recent quarters",
+          "Frequent negative free cash flow"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods"
+        ],
+        "summary": "APD scores 53/100 with a Reduce signal. Risk level: High. Review position carefully."
+      },
+      "price": 289.08,
+      "price_change_pct": -1.54,
+      "rank": 25
+    },
+    {
+      "ticker": "ADBE",
+      "name": "Adobe Inc.",
+      "sector": "Technology",
+      "composite_score": 52.6,
+      "signal": "reduce",
+      "signal_confidence": 0.75,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 77.3,
+        "growth_trend": 53.6,
+        "valuation": 93.7,
+        "sentiment": 57.5,
+        "technical": 18.0,
+        "risk_penalty": 44.1
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 11.1",
+          "[Fundamentals] Healthy net margin of 27.0%"
+        ],
+        "risks": [
+          "Low relative trading volume",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 11% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "ADBE scores 53/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 202.2,
+      "price_change_pct": 0.2,
+      "rank": 26
+    },
+    {
+      "ticker": "ABBV",
+      "name": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "composite_score": 51.6,
+      "signal": "exit_watch",
+      "signal_confidence": 0.72,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 63.2,
+        "growth_trend": 50.7,
+        "valuation": 57.5,
+        "sentiment": 66.0,
+        "technical": 70.5,
+        "risk_penalty": 40.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Outperforming benchmark by 17% over 3 months",
+          "[Sentiment] Neutral news sentiment",
+          "[Fundamentals] Negative ROE of -92.9%"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "ABBV scores 52/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 290.78,
+      "price_change_pct": -0.41,
+      "rank": 27
+    },
+    {
+      "ticker": "AAPL",
+      "name": "Apple Inc.",
+      "sector": "Technology",
+      "composite_score": 51.5,
+      "signal": "exit_watch",
+      "signal_confidence": 0.72,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 73.1,
+        "growth_trend": 52.7,
+        "valuation": 30.7,
+        "sentiment": 59.5,
+        "technical": 59.9,
+        "risk_penalty": 30.7
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Strong ROE of 27.4%"
+        ],
+        "risks": [
+          "[Valuation] Forward P/E suggests improving earnings outlook"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "margin_compression: Operating margin compressed for 2 consecutive quarters",
+          "negative_news_cluster: 10 negative articles in last 48 hours"
+        ],
+        "summary": "AAPL scores 52/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 337.33,
+      "price_change_pct": -0.78,
+      "rank": 28
+    },
+    {
+      "ticker": "LLY",
+      "name": "Eli Lilly & Co.",
+      "sector": "Healthcare",
+      "composite_score": 51.4,
+      "signal": "exit_watch",
+      "signal_confidence": 0.71,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 67.4,
+        "growth_trend": 54.2,
+        "valuation": 46.2,
+        "sentiment": 61.7,
+        "technical": 64.1,
+        "risk_penalty": 38.3
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 26.4%",
+          "[Technical] Outperforming benchmark by 22% over 3 months",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 7 negative articles in last 48 hours"
+        ],
+        "summary": "LLY scores 51/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 1326.73,
+      "price_change_pct": -0.93,
+      "rank": 29
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "composite_score": 51.3,
+      "signal": "exit",
+      "signal_confidence": 0.71,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 79.2,
+        "growth_trend": 58.3,
+        "valuation": 81.7,
+        "sentiment": 50.0,
+        "technical": 23.7,
+        "risk_penalty": 50.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Forward P/E suggests improving earnings outlook",
+          "[Fundamentals] Healthy net margin of 15.9%"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Elevated debt-to-equity ratio",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 27% below 200-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 6 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 27% over 3 months"
+        ],
+        "summary": "CAT scores 51/100 with a Exit signal. Risk level: High. Review position carefully."
+      },
+      "price": 567.74,
+      "price_change_pct": -1.11,
+      "rank": 30
+    },
+    {
+      "ticker": "JPM",
+      "name": "JPMorgan Chase & Co.",
+      "sector": "Financials",
+      "composite_score": 51.2,
+      "signal": "reduce",
+      "signal_confidence": 0.71,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 67.6,
+        "growth_trend": 52.2,
+        "valuation": 78.2,
+        "sentiment": 61.0,
+        "technical": 35.0,
+        "risk_penalty": 37.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 12.9",
+          "[Fundamentals] Healthy net margin of 30.5%",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "[Technical] Trading 5% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 5 negative articles in last 48 hours"
+        ],
+        "summary": "JPM scores 51/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 305.29,
+      "price_change_pct": -0.95,
+      "rank": 31
+    },
+    {
+      "ticker": "JNJ",
+      "name": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "composite_score": 51.1,
+      "signal": "reduce",
+      "signal_confidence": 0.7,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 58.1,
+        "growth_trend": 53.6,
+        "valuation": 58.1,
+        "sentiment": 69.2,
+        "technical": 52.3,
+        "risk_penalty": 30.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Sentiment] 13/16 recent articles are positive"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods"
+        ],
+        "summary": "JNJ scores 51/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 257.09,
+      "price_change_pct": -0.33,
+      "rank": 32
+    },
+    {
+      "ticker": "PFE",
+      "name": "Pfizer Inc.",
+      "sector": "Healthcare",
+      "composite_score": 50.1,
+      "signal": "hold",
+      "signal_confidence": 0.67,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 65.4,
+        "growth_trend": 51.4,
+        "valuation": 79.4,
+        "sentiment": 58.0,
+        "technical": 43.8,
+        "risk_penalty": 42.2
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Forward P/E suggests improving earnings outlook",
+          "[Fundamentals] Healthy net margin of 19.6%"
+        ],
+        "risks": [
+          "Inconsistent earnings across recent quarters"
+        ],
+        "changes": [
+          "Signal changed from Reduce to Hold"
+        ],
+        "exit_warnings": [],
+        "summary": "PFE scores 50/100 \u2014 currently a Hold. Risk level: Medium."
+      },
+      "price": 26.41,
+      "price_change_pct": -0.53,
+      "rank": 33
+    },
+    {
+      "ticker": "BLK",
+      "name": "BlackRock Inc.",
+      "sector": "Financials",
+      "composite_score": 49.8,
+      "signal": "reduce",
+      "signal_confidence": 0.66,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 62.7,
+        "growth_trend": 57.0,
+        "valuation": 57.9,
+        "sentiment": 54.0,
+        "technical": 56.4,
+        "risk_penalty": 36.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Fundamentals] Healthy net margin of 21.4%"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal changed from Exit Watch to Reduce",
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters"
+        ],
+        "summary": "BLK scores 50/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 1104.59,
+      "price_change_pct": -1.55,
+      "rank": 34
+    },
+    {
+      "ticker": "UNH",
+      "name": "UnitedHealth Group",
+      "sector": "Healthcare",
+      "composite_score": 48.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.6,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 62.0,
+        "growth_trend": 46.6,
+        "valuation": 85.0,
+        "sentiment": 63.5,
+        "technical": 35.2,
+        "risk_penalty": 45.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Forward P/E suggests improving earnings outlook",
+          "[Sentiment] Neutral news sentiment",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "[Technical] Trading 5% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "UNH scores 48/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 350.1,
+      "price_change_pct": 0.17,
+      "rank": 35
+    },
+    {
+      "ticker": "BAC",
+      "name": "Bank of America",
+      "sector": "Financials",
+      "composite_score": 47.6,
+      "signal": "exit",
+      "signal_confidence": 0.59,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 55.2,
+        "growth_trend": 52.2,
+        "valuation": 89.9,
+        "sentiment": 60.2,
+        "technical": 27.4,
+        "risk_penalty": 38.6
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 11.1",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "[Technical] Trading 13% below 200-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 5 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 15% over 3 months"
+        ],
+        "summary": "BAC scores 48/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 46.49,
+      "price_change_pct": -0.45,
+      "rank": 36
+    },
+    {
+      "ticker": "NKE",
+      "name": "Nike Inc.",
+      "sector": "Consumer Discretionary",
+      "composite_score": 47.4,
+      "signal": "exit",
+      "signal_confidence": 0.58,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 75.0,
+        "growth_trend": 42.9,
+        "valuation": 82.5,
+        "sentiment": 49.2,
+        "technical": 30.7,
+        "risk_penalty": 46.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] High PEG ratio of 5.86",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 9% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "negative_news_cluster: 6 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 15% over 3 months"
+        ],
+        "summary": "NKE scores 47/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 32.44,
+      "price_change_pct": -0.09,
+      "rank": 37
+    },
+    {
+      "ticker": "GOOGL",
+      "name": "Alphabet Inc.",
+      "sector": "Technology",
+      "composite_score": 46.4,
+      "signal": "exit",
+      "signal_confidence": 0.55,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 65.2,
+        "growth_trend": 50.7,
+        "valuation": 69.8,
+        "sentiment": 59.0,
+        "technical": 26.4,
+        "risk_penalty": 48.6
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 14.7",
+          "[Fundamentals] Healthy net margin of 20.7%"
+        ],
+        "risks": [
+          "[Technical] Trading 16% below 200-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters",
+          "negative_news_cluster: 13 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "GOOGL scores 46/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 281.25,
+      "price_change_pct": -0.28,
+      "rank": 38
+    },
+    {
+      "ticker": "HON",
+      "name": "Honeywell International",
+      "sector": "Industrials",
+      "composite_score": 45.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.5,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 60.8,
+        "growth_trend": 44.9,
+        "valuation": 81.2,
+        "sentiment": 48.9,
+        "technical": 54.6,
+        "risk_penalty": 51.6
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 11.3",
+          "[Fundamentals] Average fundamental metrics"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal overridden from Hold due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters"
+        ],
+        "summary": "HON scores 45/100 with a Exit Watch signal. Risk level: High. Review position carefully."
+      },
+      "price": 227.27,
+      "price_change_pct": -2.55,
+      "rank": 39
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle Corp.",
+      "sector": "Technology",
+      "composite_score": 44.8,
+      "signal": "reduce",
+      "signal_confidence": 0.51,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 50.0,
+        "growth_trend": 74.3,
+        "valuation": 72.0,
+        "sentiment": 53.9,
+        "technical": 21.5,
+        "risk_penalty": 59.6
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Growth] Revenue growth is accelerating QoQ",
+          "[Valuation] Forward P/E suggests improving earnings outlook"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Frequent negative free cash flow",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 24% below 200-day SMA"
+        ],
+        "changes": [
+          "No significant changes from previous day"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 16 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "ORCL scores 45/100 with a Reduce signal. Risk level: High. Review position carefully."
+      },
+      "price": 111.04,
+      "price_change_pct": -2.1,
+      "rank": 40
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon.com Inc.",
+      "sector": "Technology",
+      "composite_score": 44.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.53,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 41.3,
+        "growth_trend": 50.1,
+        "valuation": 63.6,
+        "sentiment": 60.0,
+        "technical": 71.9,
+        "risk_penalty": 42.3
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] RSI at 79 (overbought zone)",
+          "[Valuation] Attractive PEG ratio of 0.59",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "No significant risk flags detected"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 11 negative articles in last 48 hours"
+        ],
+        "summary": "AMZN scores 44/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 270.02,
+      "price_change_pct": -0.67,
+      "rank": 41
+    },
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher Scientific",
+      "sector": "Healthcare",
+      "composite_score": 44.1,
+      "signal": "exit_watch",
+      "signal_confidence": 0.53,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 45.4,
+        "growth_trend": 47.0,
+        "valuation": 51.2,
+        "sentiment": 60.8,
+        "technical": 78.5,
+        "risk_penalty": 42.7
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] RSI at 74 (overbought zone)",
+          "[Sentiment] 24/28 recent articles are positive"
+        ],
+        "risks": [
+          "Low relative trading volume"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods"
+        ],
+        "summary": "TMO scores 44/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 720.36,
+      "price_change_pct": -0.61,
+      "rank": 42
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "sector": "Technology",
+      "composite_score": 43.4,
+      "signal": "exit_watch",
+      "signal_confidence": 0.55,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 59.0,
+        "growth_trend": 59.8,
+        "valuation": 22.4,
+        "sentiment": 57.6,
+        "technical": 40.1,
+        "risk_penalty": 47.0
+      },
+      "explanation": {
+        "top_reasons": [
+          "Average performance across all dimensions"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Significant drawdown in last 12 months",
+          "[Valuation] High P/E of 99.7"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "debt_stress: Debt-to-equity increased 117% over recent quarters",
+          "negative_news_cluster: 13 negative articles in last 48 hours"
+        ],
+        "summary": "AMD scores 43/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 466.37,
+      "price_change_pct": -1.41,
+      "rank": 43
+    },
+    {
+      "ticker": "GS",
+      "name": "Goldman Sachs",
+      "sector": "Financials",
+      "composite_score": 42.2,
+      "signal": "exit_watch",
+      "signal_confidence": 0.59,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 58.7,
+        "growth_trend": 42.8,
+        "valuation": 75.6,
+        "sentiment": 59.3,
+        "technical": 25.8,
+        "risk_penalty": 54.1
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 11.5"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio",
+          "Low relative trading volume",
+          "[Technical] Trading 6% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 7 negative articles in last 48 hours"
+        ],
+        "summary": "GS scores 42/100 with a Exit Watch signal. Risk level: High. Review position carefully."
+      },
+      "price": 797.02,
+      "price_change_pct": -0.77,
+      "rank": 44
+    },
+    {
+      "ticker": "META",
+      "name": "Meta Platforms Inc.",
+      "sector": "Technology",
+      "composite_score": 41.2,
+      "signal": "exit",
+      "signal_confidence": 0.63,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 47.3,
+        "growth_trend": 39.5,
+        "valuation": 54.9,
+        "sentiment": 60.7,
+        "technical": 69.9,
+        "risk_penalty": 49.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Trading 8% above 50-day SMA",
+          "[Sentiment] Neutral news sentiment"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Low relative trading volume",
+          "[Growth] Strong YoY revenue growth of 26%"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "margin_compression: Operating margin compressed for 3 consecutive quarters",
+          "negative_news_cluster: 11 negative articles in last 48 hours"
+        ],
+        "summary": "META scores 41/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 703.13,
+      "price_change_pct": -0.29,
+      "rank": 45
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce Inc.",
+      "sector": "Technology",
+      "composite_score": 37.0,
+      "signal": "reduce",
+      "signal_confidence": 0.73,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 25.0,
+        "growth_trend": 60.5,
+        "valuation": 92.9,
+        "sentiment": 53.3,
+        "technical": 17.5,
+        "risk_penalty": 49.0
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Valuation] Low P/E of 13.6",
+          "[Growth] Revenue growth is accelerating QoQ"
+        ],
+        "risks": [
+          "Low relative trading volume",
+          "Significant drawdown in last 12 months",
+          "[Fundamentals] Average fundamental metrics",
+          "[Technical] Trading 21% below 50-day SMA"
+        ],
+        "changes": [
+          "No significant changes from previous day"
+        ],
+        "exit_warnings": [
+          "negative_news_cluster: 8 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 20% over 3 months"
+        ],
+        "summary": "CRM scores 37/100 with a Reduce signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 152.53,
+      "price_change_pct": -0.27,
+      "rank": 46
+    },
+    {
+      "ticker": "TSLA",
+      "name": "Tesla Inc.",
+      "sector": "Technology",
+      "composite_score": 35.8,
+      "signal": "exit_watch",
+      "signal_confidence": 0.69,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 44.0,
+        "growth_trend": 40.8,
+        "valuation": 14.8,
+        "sentiment": 57.7,
+        "technical": 64.0,
+        "risk_penalty": 46.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Technical] Recent golden cross (50 SMA crossed above 200 SMA)"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "[Valuation] High P/E of 428.6"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "margin_compression: Operating margin compressed for 2 consecutive quarters",
+          "negative_news_cluster: 9 negative articles in last 48 hours"
+        ],
+        "summary": "TSLA scores 36/100 with a Exit Watch signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 389.99,
+      "price_change_pct": 0.63,
+      "rank": 47
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel Corp.",
+      "sector": "Technology",
+      "composite_score": 35.0,
+      "signal": "exit",
+      "signal_confidence": 0.67,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 50.4,
+        "growth_trend": 47.6,
+        "valuation": 50.6,
+        "sentiment": 53.2,
+        "technical": 15.7,
+        "risk_penalty": 61.8
+      },
+      "explanation": {
+        "top_reasons": [
+          "Average performance across all dimensions"
+        ],
+        "risks": [
+          "High volatility (annualized)",
+          "Inconsistent earnings across recent quarters",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 11% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 16 negative articles in last 48 hours",
+          "peer_underperformance: Underperforming sector by 39% over 3 months"
+        ],
+        "summary": "INTC scores 35/100 with a Exit signal. Risk level: High. Review position carefully."
+      },
+      "price": 55.52,
+      "price_change_pct": -1.86,
+      "rank": 48
+    },
+    {
+      "ticker": "BA",
+      "name": "Boeing Co.",
+      "sector": "Industrials",
+      "composite_score": 35.0,
+      "signal": "exit",
+      "signal_confidence": 0.67,
+      "risk_level": "high",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 44.3,
+        "growth_trend": 41.0,
+        "valuation": 61.5,
+        "sentiment": 61.7,
+        "technical": 22.7,
+        "risk_penalty": 61.9
+      },
+      "explanation": {
+        "top_reasons": [
+          "[Sentiment] Neutral news sentiment",
+          "[Valuation] Average valuation relative to sector"
+        ],
+        "risks": [
+          "Elevated debt-to-equity ratio",
+          "Inconsistent earnings across recent quarters",
+          "Significant drawdown in last 12 months",
+          "[Technical] Trading 21% below 200-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "revenue_deceleration: Revenue growth decelerating for 2 consecutive periods",
+          "negative_news_cluster: 3 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA"
+        ],
+        "summary": "BA scores 35/100 with a Exit signal. Risk level: High. Review position carefully."
+      },
+      "price": 158.98,
+      "price_change_pct": -1.0,
+      "rank": 49
+    },
+    {
+      "ticker": "NOW",
+      "name": "ServiceNow Inc.",
+      "sector": "Technology",
+      "composite_score": 32.8,
+      "signal": "exit",
+      "signal_confidence": 0.59,
+      "risk_level": "medium",
+      "score_delta": null,
+      "scores": {
+        "fundamentals": 35.4,
+        "growth_trend": 48.2,
+        "valuation": 51.8,
+        "sentiment": 52.6,
+        "technical": 14.5,
+        "risk_penalty": 46.5
+      },
+      "explanation": {
+        "top_reasons": [
+          "Average performance across all dimensions"
+        ],
+        "risks": [
+          "Low relative trading volume",
+          "Significant drawdown in last 12 months",
+          "[Fundamentals] Average fundamental metrics",
+          "[Technical] Trading 17% below 50-day SMA"
+        ],
+        "changes": [
+          "Signal overridden from Reduce due to exit triggers"
+        ],
+        "exit_warnings": [
+          "earnings_deterioration: EPS declined in 2 of last 3 quarters",
+          "debt_stress: Debt-to-equity increased 210% over recent quarters",
+          "negative_news_cluster: 9 negative articles in last 48 hours",
+          "price_breakdown: Price below declining 200-day SMA",
+          "peer_underperformance: Underperforming sector by 24% over 3 months"
+        ],
+        "summary": "NOW scores 33/100 with a Exit signal. Risk level: Medium. Review position carefully."
+      },
+      "price": 81.63,
+      "price_change_pct": 0.75,
+      "rank": 50
+    }
+  ]
+}

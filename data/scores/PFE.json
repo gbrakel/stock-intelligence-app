@@ -2,6 +2,21 @@
   "ticker": "PFE",
   "history": [
     {
+      "date": "2027-01-01",
+      "composite": 50.1,
+      "signal": "hold",
+      "signal_confidence": 0.67,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 65.4,
+        "growth_trend": 51.4,
+        "valuation": 79.4,
+        "sentiment": 58.0,
+        "technical": 43.8,
+        "risk_penalty": 42.2
+      }
+    },
+    {
       "date": "2026-12-31",
       "composite": 50.6,
       "signal": "reduce",

@@ -2,6 +2,22 @@
   "ticker": "NKE",
   "quarterly": [
     {
+      "period_end": "2026-11-30",
+      "revenue": 11023000000.0,
+      "net_income": null,
+      "eps": 0.37,
+      "gross_margin": null,
+      "operating_margin": null,
+      "net_margin": null,
+      "free_cash_flow": null,
+      "total_debt": null,
+      "total_equity": null,
+      "cash_and_equivalents": null,
+      "roe": null,
+      "roa": null,
+      "shares_outstanding": 1486800000.0
+    },
+    {
       "period_end": "2026-08-31",
       "revenue": 11213000000.0,
       "net_income": 712000000.0,
@@ -67,19 +83,19 @@
     },
     {
       "period_end": "2025-08-31",
-      "revenue": 11720000000.0,
+      "revenue": null,
       "net_income": 727000000.0,
-      "eps": 0.49,
-      "gross_margin": 0.42175767918088736,
-      "operating_margin": 0.07909556313993174,
-      "net_margin": 0.06203071672354949,
+      "eps": null,
+      "gross_margin": null,
+      "operating_margin": null,
+      "net_margin": null,
       "free_cash_flow": 15000000.0,
       "total_debt": 11061000000.0,
       "total_equity": 13468000000.0,
       "cash_and_equivalents": 7024000000.0,
       "roe": 0.05397980397980398,
       "roa": 0.019472866555954357,
-      "shares_outstanding": 1476600000.0
+      "shares_outstanding": null
     }
   ],
   "annual": [
@@ -165,12 +181,12 @@
     }
   ],
   "valuation": {
-    "pe_ratio": 18.241573,
-    "forward_pe": 25.330183,
-    "ev_ebitda": 10.819,
-    "price_to_sales": 1.0840915,
-    "peg_ratio": 6.03,
-    "market_cap": 48227979264,
-    "enterprise_value": 51077394432
+    "pe_ratio": 18.224718,
+    "forward_pe": 25.306778,
+    "ev_ebitda": 10.81,
+    "price_to_sales": 1.0849694,
+    "peg_ratio": 5.86,
+    "market_cap": 48267034624,
+    "enterprise_value": 51032793088
   }
 }
