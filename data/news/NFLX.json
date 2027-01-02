@@ -2,6 +2,28 @@
   "ticker": "NFLX",
   "articles": [
     {
+      "headline": "GTN or NFLX: Which Is the Better Value Stock Right Now?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=6962c5f8c1de53f10a22df859b308210ea233e50df48986e17da35ec9d12b524",
+      "published_at": "2027-01-01T15:40:02",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.921,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Jim Cramer Warns That Passive Investing Can Punish Great Companies for Problems They Don\u2019t Have",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=f9345e53280a7c14b0968f5f574ec73dd76332c82cf9acabe7dd90545591c71a",
+      "published_at": "2027-01-01T11:17:33",
+      "sentiment": "negative",
+      "sentiment_score": -0.847,
+      "sentiment_confidence": 0.847,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "Own Netflix Stock? Watch Its Slowing Sales Growth",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=6546599a328e33c03e76a22bcde7916fb5e6d9c187e30bd4084242f876083c49",
@@ -20,6 +42,17 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.828,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Most Active S&P 500 Stocks in Latest Session: NVDA Leads Volume, FCX Jumps 12.45%",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=8a342a11d99bc1c0d33883cca3ebbe5baa2d2105614f760996abdeeacd38b3a6",
+      "published_at": "2026-12-31T19:05:39",
+      "sentiment": "positive",
+      "sentiment_score": 0.56,
+      "sentiment_confidence": 0.56,
       "relevance_score": 1.0,
       "event_type": null
     },
@@ -515,39 +548,6 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.666,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Consumer Staples Advances Sectors In Monday Trading As Technology Declines",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=8885f376d5f5934cff96522a2a8e21153e629872bfe585a1434f0cef517d6fc7",
-      "published_at": "2026-12-28T12:00:24",
-      "sentiment": "positive",
-      "sentiment_score": 0.536,
-      "sentiment_confidence": 0.536,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Netflix fair value and upside: what the models show",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=ca832613ed85cdc2e45732cbf1c58a3707e87278d354d945208e7dadb19c2307",
-      "published_at": "2026-12-28T11:55:34",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.928,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Netflix Fell 27.9% in 2026. Its Reported $4 Billion World Cup Bet Has to Pay Off",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8e065d7b25f1b44242abdf3377fed63fff5b00d183c32aca3e382f8b9b95a4cf",
-      "published_at": "2026-12-28T08:36:26",
-      "sentiment": "negative",
-      "sentiment_score": -0.968,
-      "sentiment_confidence": 0.968,
       "relevance_score": 1.0,
       "event_type": null
     }

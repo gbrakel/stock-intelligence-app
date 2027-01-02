@@ -2,6 +2,21 @@
   "ticker": "TSLA",
   "history": [
     {
+      "date": "2027-01-02",
+      "composite": 35.6,
+      "signal": "exit_watch",
+      "signal_confidence": 0.69,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 44.0,
+        "growth_trend": 40.8,
+        "valuation": 14.8,
+        "sentiment": 56.9,
+        "technical": 64.0,
+        "risk_penalty": 47.1
+      }
+    },
+    {
       "date": "2027-01-01",
       "composite": 35.8,
       "signal": "exit_watch",

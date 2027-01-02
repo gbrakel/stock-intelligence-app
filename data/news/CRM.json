@@ -2,6 +2,61 @@
   "ticker": "CRM",
   "articles": [
     {
+      "headline": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=93e32a6120bff7c028e235d68453bcfaaf8d2575bf76f24cbc7f9571c853f399",
+      "published_at": "2027-01-01T20:32:13",
+      "sentiment": "positive",
+      "sentiment_score": 0.66,
+      "sentiment_confidence": 0.66,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Why Is Salesforce (CRM) Down 16.6% Since Last Earnings Report?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cf1bdbb28171865292202616af2d2c2802d61801ac17d12a455c849c9066c8e3",
+      "published_at": "2027-01-01T15:30:03",
+      "sentiment": "negative",
+      "sentiment_score": -0.971,
+      "sentiment_confidence": 0.971,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Salesforce Is Down 42% From Its September High. What Will It Take to Get Back to $260?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=7cbd9b9dd02359d723efad1df2f0318bd8c0df0e9beeb650bfbc261f1dbf33a8",
+      "published_at": "2027-01-01T14:20:40",
+      "sentiment": "negative",
+      "sentiment_score": -0.965,
+      "sentiment_confidence": 0.965,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Salesforce's Sales Sped Up While Its Stock Sank",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=0ba5c097b6891791cdc259294dcec7e224d7a62e46459b28cc64d77564a6f66f",
+      "published_at": "2027-01-01T12:55:32",
+      "sentiment": "positive",
+      "sentiment_score": 0.789,
+      "sentiment_confidence": 0.789,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon\u2019s \u201c15% of Anthropic\u201d Being Ignored?",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=cd7b1ff0940b01413c8566727f183796d17fa480f8c0e4fe06a6b129383ce43b",
+      "published_at": "2027-01-01T11:50:33",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.693,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "Anthropic's privacy problem just hit Wall Street",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=439833691eb7c32c281dce63fd1f6368cef5b06f6bcbe0a5d312e488376de595",
@@ -493,61 +548,6 @@
       "sentiment": "positive",
       "sentiment_score": 0.833,
       "sentiment_confidence": 0.833,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "'Software Is More Than Just Software': Steve Eisman Challenges the Idea That AI Will Make Software Companies Obsolete",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=2c24a74fbc0620cd4b0e53cc999ae5c2b66194d1371db51aaf2c825faf882bff",
-      "published_at": "2026-12-28T11:00:05",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.572,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Salesforce, Microsoft and ServiceNow Are Betting on AI Agents. Which Stock Has the Edge?",
-      "source": "Benzinga",
-      "url": "https://finnhub.io/api/news?id=f584b5d7afa2ca31984ee237c3ea2d237d4f976829a0e41b358560a98bd2c1f5",
-      "published_at": "2026-12-28T10:42:45",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.933,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "What Salesforce Stock\u2019s AI Business Model Shift Means For Shareholders",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=2554db1412aa836d0d49d84869c8a0cde0170b800e27e112e6551e911016a89a",
-      "published_at": "2026-12-27T20:07:08",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.903,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "5 Stocks Jim Cramer Prefers Over Their Rivals",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=8244789ad1119cc4643207be33b31102bd6adfa9904e0e14aa7384481df302a1",
-      "published_at": "2026-12-27T19:12:45",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.873,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "AI agents killed the software seat\u2019s dominance. Now someone has to define \u201cresolved\u201d",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=02a8affd955b05fc2c0e6805e8c49fba2acc22194426cb7d459cb8d41c1b75df",
-      "published_at": "2026-12-27T11:30:00",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.754,
       "relevance_score": 1.0,
       "event_type": null
     }

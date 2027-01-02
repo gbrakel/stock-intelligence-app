@@ -2,6 +2,28 @@
   "ticker": "CSCO",
   "articles": [
     {
+      "headline": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=22cdcee8ae2ce9f953a1fcfd6da0ad861dfd8c82aaeeb082002446793ca48bc0",
+      "published_at": "2027-01-01T18:24:10",
+      "sentiment": "positive",
+      "sentiment_score": 0.525,
+      "sentiment_confidence": 0.525,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "Nvidia Or Anthropic? Being Right Can Still Cost You",
+      "source": "Yahoo",
+      "url": "https://finnhub.io/api/news?id=432f03523c5fdc66ce3377495e340c222b9a83baa603def35d8676a75df725a4",
+      "published_at": "2027-01-01T13:31:45",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.505,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "These Were the Hottest S&P 500 Stocks of 2026",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=d89fb6ae9b4cf89340bd7e8c97af292c4843e4eb9e4f714c5eb514eed6974af6",
@@ -24,6 +46,17 @@
       "event_type": null
     },
     {
+      "headline": "Dow Jones Top Losers: Steepest Declines in Today's US Session",
+      "source": "ChartMill",
+      "url": "https://finnhub.io/api/news?id=6dd10e88e0fdf3dcf7b4afb950a2732f1f0dfaf320c27fb335c734089c7b2c29",
+      "published_at": "2026-12-31T17:40:23",
+      "sentiment": "negative",
+      "sentiment_score": -0.954,
+      "sentiment_confidence": 0.954,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
       "headline": "Best Momentum Stocks to Buy for December 31st",
       "source": "Yahoo",
       "url": "https://finnhub.io/api/news?id=acbacc76b3eee04d057af6a6960c71fef11df9c2d7ecd263265053859cb47919",
@@ -42,6 +75,17 @@
       "sentiment": "neutral",
       "sentiment_score": 0.0,
       "sentiment_confidence": 0.946,
+      "relevance_score": 1.0,
+      "event_type": null
+    },
+    {
+      "headline": "The Investment Committee's year-end report card: Cisco, Taiwan Semi and Meta",
+      "source": "CNBC",
+      "url": "https://finnhub.io/api/news?id=42bfacc632d846739506dad905086922af303fc017fb9580c8083cba0e674ccb",
+      "published_at": "2026-12-31T13:02:13",
+      "sentiment": "neutral",
+      "sentiment_score": 0.0,
+      "sentiment_confidence": 0.947,
       "relevance_score": 1.0,
       "event_type": null
     },
@@ -504,50 +548,6 @@
       "sentiment": "positive",
       "sentiment_score": 0.555,
       "sentiment_confidence": 0.555,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Cisco's Networking Growth Accelerates: Can it Beat ANET & NVDA?",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=b601b75aa5b8e265299877d33d3676390e62df4ae644fc84f073d7f6d337122b",
-      "published_at": "2026-12-28T16:40:00",
-      "sentiment": "positive",
-      "sentiment_score": 0.932,
-      "sentiment_confidence": 0.932,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Being the Bridge: Celebrating Cisco's Community Impact Champions",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=4d85a2ad194dfc85b1c05e0f8f2a6f6cae66bafc520257c54973666c3a761377",
-      "published_at": "2026-12-28T15:30:00",
-      "sentiment": "neutral",
-      "sentiment_score": 0.0,
-      "sentiment_confidence": 0.723,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Cisco Systems (CSCO)'s Technical Outlook is Bright After Key Golden Cross",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=5aa4649bc2a89d2a654d2f1082dabda49ed49cc7ad3525d3113eba336ec88ac2",
-      "published_at": "2026-12-28T13:55:01",
-      "sentiment": "positive",
-      "sentiment_score": 0.948,
-      "sentiment_confidence": 0.948,
-      "relevance_score": 1.0,
-      "event_type": null
-    },
-    {
-      "headline": "Why Ciena Stock's Fall Hasn't Made It Safer",
-      "source": "Yahoo",
-      "url": "https://finnhub.io/api/news?id=46ec68bfc921f6158708a56e32af38794b7f54225374b71c40ec5cb33ce005ec",
-      "published_at": "2026-12-28T13:49:57",
-      "sentiment": "negative",
-      "sentiment_score": -0.563,
-      "sentiment_confidence": 0.563,
       "relevance_score": 1.0,
       "event_type": null
     }

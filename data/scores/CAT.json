@@ -2,6 +2,21 @@
   "ticker": "CAT",
   "history": [
     {
+      "date": "2027-01-02",
+      "composite": 52.2,
+      "signal": "exit",
+      "signal_confidence": 0.74,
+      "risk_level": "high",
+      "scores": {
+        "fundamentals": 79.2,
+        "growth_trend": 58.3,
+        "valuation": 81.7,
+        "sentiment": 54.9,
+        "technical": 23.7,
+        "risk_penalty": 50.7
+      }
+    },
+    {
       "date": "2027-01-01",
       "composite": 51.3,
       "signal": "exit",

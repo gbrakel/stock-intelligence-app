@@ -2,6 +2,21 @@
   "ticker": "ADBE",
   "history": [
     {
+      "date": "2027-01-02",
+      "composite": 53.2,
+      "signal": "reduce",
+      "signal_confidence": 0.77,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 77.3,
+        "growth_trend": 53.6,
+        "valuation": 93.7,
+        "sentiment": 60.5,
+        "technical": 18.0,
+        "risk_penalty": 44.3
+      }
+    },
+    {
       "date": "2027-01-01",
       "composite": 52.6,
       "signal": "reduce",

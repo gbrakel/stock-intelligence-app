@@ -2,6 +2,21 @@
   "ticker": "CSCO",
   "history": [
     {
+      "date": "2027-01-02",
+      "composite": 56.6,
+      "signal": "hold",
+      "signal_confidence": 0.78,
+      "risk_level": "medium",
+      "scores": {
+        "fundamentals": 63.1,
+        "growth_trend": 75.1,
+        "valuation": 42.0,
+        "sentiment": 60.6,
+        "technical": 86.5,
+        "risk_penalty": 40.2
+      }
+    },
+    {
       "date": "2027-01-01",
       "composite": 56.8,
       "signal": "reduce",
